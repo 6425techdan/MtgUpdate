@@ -1,0 +1,27 @@
+# NOTICE — Attribution and redistribution
+
+Project Magic (`MtgUpdate`) is an independent maintenance effort based on existing Tabletop Simulator Steam Workshop tables.
+
+## Upstream Workshop works
+
+This project references and may incorporate content derived from:
+
+1. **MTG 4 player table - scripted** — Oops I Baked a Pie — Steam Workshop ID `2296042369`  
+   https://steamcommunity.com/sharedfiles/filedetails/?id=2296042369
+
+2. **MTG EDH 4 Players** — Wrexz — Steam Workshop ID `3525366816`  
+   https://steamcommunity.com/sharedfiles/filedetails/?id=3525366816
+
+Those Workshop pages credit additional contributors and components (including, among others, Encoder-related work, deck importer components, stickers, morph, room assets, and related inspiration). Treat those credits as part of the provenance chain when preparing any release description.
+
+## License status
+
+As of the M0 discovery assessment (2026-12-16), no clear open-source license for the full Oops/Wrexz table lineage was identified (`observed`). Community projects deriving from the same lineage have noted the absence of a stated OSS license.
+
+**Public availability on Steam Workshop does not constitute permission to redistribute.**
+
+Do not publish a derivative Workshop item, change visibility to public, or distribute bundled third-party assets until Dan explicitly authorizes publishing **and** redistribution/credit review is complete.
+
+## This repository
+
+Documentation, tooling, and any original code contributed here should be attributed to the repository owner unless a LICENSE file states otherwise. Upstream-derived JSON/scripts retained under `refs/` or `workspace/` remain subject to upstream rights.
