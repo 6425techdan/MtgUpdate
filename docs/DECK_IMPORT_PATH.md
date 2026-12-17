@@ -66,7 +66,8 @@ Oops Workshop text highlights **rikrassen’s GUI importer** as the one-button t
 3. `WebRequest.get` / `WebRequest.custom` → `spawnDeck` / `spawnDeckFromScryfall` / `setCard` style handlers.
 4. Also references `GITURL` + `WebRequest.get(GITURL, self, 'uVersion')` for self-update pattern.
 
-**Hypotheses:** Scryfall throttling, Moxfield API changes, http vs https Scryfall hosts mixed in script.
+**Static fixes:** BUG-001 (`WebRequrest`→`WebRequest`); BUG-002 (all Scryfall API hosts → `https://`, booster foil slots use `apiRnd`). See [IMPORTER_CALL_GRAPHS.md](IMPORTER_CALL_GRAPHS.md).  
+**Remaining hypotheses:** Scryfall throttling, Moxfield API changes, TTS 2.0 permissions (`needs in-game test`).
 
 ---
 

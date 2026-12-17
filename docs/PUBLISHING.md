@@ -16,11 +16,28 @@ Procedures for when M6 (or an explicit human request) authorizes a Dan-owned Wor
 - [ ] Workspace save is the intended release candidate (not a half-edited subscription file)
 - [ ] Dan explicitly requests publish / update
 
+## Gap: repo → inject → Saves → Upload
+
+Git alone cannot publish. The workable path:
+
+```text
+refs/workshop/3525366816.json  +  src/
+        ▼  python tools/tts_roundtrip.py inject
+workspace/TS_Save_MtgUpdate_Dev.json
+        ▼  workshop/Stage-DevSave.ps1   (Saves only — never Mods\Workshop\3525366816.json)
+Documents\…\Saves\TS_Save_MtgUpdate_Dev.json
+        ▼  TTS load → QA
+UPLOAD → Workshop Upload   (Dan only; new item ID)
+```
+
+Optional local candidate (still not Steam): `workshop/Stage-WorkshopCandidate.ps1` → `workshop/staging/MtgUpdate_Independent_Candidate.json`.  
+Path details: [STEAM_PATHS.md](STEAM_PATHS.md), [../workshop/README.md](../workshop/README.md).
+
 ## In-game Workshop upload (summary)
 
 Per [TTS KB — Steam Workshop](https://kb.tabletopsimulator.com/custom-content/steam-workshop/):
 
-1. Prepare the table in TTS from the release-candidate save.
+1. Prepare the table in TTS from the release-candidate save (injected Dev save, not the Wrexz subscription file).
 2. Use **UPLOAD → Workshop Upload** (may be hidden until enabled in UI).
 3. For **updates**, you need the Workshop ID of *your* item — not Wrexz’s or Oops’s.
 4. Set title, description, visibility, and preview image carefully.

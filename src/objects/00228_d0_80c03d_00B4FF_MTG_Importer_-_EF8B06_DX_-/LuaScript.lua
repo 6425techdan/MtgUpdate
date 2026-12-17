@@ -1041,7 +1041,13 @@ function loadDeckFromScryfall(bundledData)
                         table.insert(allFound, found[i])
                     end
                 else
+                    local detail = (decoded and (decoded.details or decoded.type)) or "unknown Scryfall error"
+                    printError("Scryfall collection error: " .. tostring(detail), bundledData.playerColor)
                     lockImporter(false)
+                    local caller = getObjectFromGUID(bundledData.callerGUID)
+                    if caller then
+                        caller.call("lockSelf", false)
+                    end
                     return
                 end
             elseif res.response_code == 429 then --Too Many Requests

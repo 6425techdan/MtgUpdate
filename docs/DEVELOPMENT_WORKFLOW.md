@@ -13,7 +13,9 @@ Edit TTS table scripts via **extract → edit → reinject**, not by hand-editin
 | `src/objects/<id>/` | Per-node `LuaScript.lua`, optional `XmlUI.xml`, `meta.json` |
 | `src/manifest.json` | Path tokens + SHA-256 for every extracted node |
 | `workspace/*.json` | Working saves / roundtrip outputs (gitignored) |
+| `workshop/` | Path config + Stage-DevSave / staging helpers (no Steam publish) |
 | `tools/tts_roundtrip.py` | Extract / inject / verify |
+| `tools/test_static_importers.py` | URL / typo scans (no TTS) |
 
 **Identity:** `path_tokens` in `meta.json` / `manifest.json` (e.g. `ObjectStates/12/ContainedObjects/0`). GUIDs are **not** unique inside Kirby bags.
 
@@ -45,7 +47,15 @@ python tools/tts_roundtrip.py roundtrip `
   --report workspace/roundtrip_report.json
 ```
 
-Copy `workspace/TS_Save_MtgUpdate_Dev.json` into TTS `Saves\` (or Save As in-game) to load. Do **not** overwrite `Mods\Workshop\3525366816.json`.
+Stage into TTS Saves (preferred):
+
+```powershell
+.\workshop\Stage-DevSave.ps1          # inject + copy to Saves\TS_Save_MtgUpdate_Dev.json
+.\workshop\Verify-SubscriptionIntact.ps1
+python tools/test_static_importers.py
+```
+
+Or copy manually. Do **not** overwrite `Mods\Workshop\3525366816.json`. Path map: [STEAM_PATHS.md](STEAM_PATHS.md).
 
 ## Round-trip guarantees
 

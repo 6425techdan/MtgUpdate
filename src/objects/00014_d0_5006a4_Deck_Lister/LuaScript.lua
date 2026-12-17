@@ -53,26 +53,21 @@ function lister(obj,pColor)
     end
 
     -- remove any existing tabs corresponding to player color
-    local proceed=false
+    -- (#tabs==0 used to deadlock: gate never became true)
     local tabs = getNotebookTabs()
-    for i,tab in pairs(tabs) do
+    for _,tab in pairs(tabs) do
       if tab.color==pColor then
         removeNotebookTab(tab.index)
-      end
-      if i==#tabs then
-        proceed=true
       end
     end
 
     -- once all existing player notebook tabs are removed, create a new one, containing the deck list
     -- (this way both Amuzet's and Omes importers direct to this notebook tab)
-    Wait.condition(function()
-      Wait.time(function()
-        addNotebookTab({title=pColor , body=list , color=pColor})
-        Player[pc].broadcast('Deck list in Notebook Tab: '..pColor..'\n'..
-                             'Type [b][i]scryfall deck[/i][/b] into chat to re-import deck')
-      end,0.2)
-    end,function() return proceed end)
+    Wait.time(function()
+      addNotebookTab({title=pColor , body=list , color=pColor})
+      Player[pc].broadcast('Deck list in Notebook Tab: '..pColor..'\n'..
+                           'Type [b][i]scryfall deck[/i][/b] into chat to re-import deck')
+    end,0.2)
 
   end
 end

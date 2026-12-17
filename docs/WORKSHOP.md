@@ -37,7 +37,8 @@ If Documents is redirected to OneDrive, check:
 | Workshop media | `Mods\Images`, `Mods\Models`, … | Downloaded assets |
 | Saves | `Saves\TS_Save_*.json` (numbered) | Use Save As for an editable workspace |
 
-Official KB: [Importing Mods](https://kb.tabletopsimulator.com/custom-content/importing-mods/), [Steam Workshop](https://kb.tabletopsimulator.com/custom-content/steam-workshop/).
+Official KB: [Importing Mods](https://kb.tabletopsimulator.com/custom-content/importing-mods/), [Steam Workshop](https://kb.tabletopsimulator.com/custom-content/steam-workshop/).  
+Verified Danlake path map: [STEAM_PATHS.md](STEAM_PATHS.md). Staging helpers: [../workshop/README.md](../workshop/README.md).
 
 ## Safe edit policy
 

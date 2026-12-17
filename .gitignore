@@ -10,8 +10,10 @@ Mods/
 # Large Workshop/save JSON lives on disk for local work; track MANIFEST only
 refs/workshop/*.json
 workspace/*.json
+workshop/staging/*.json
 !refs/workshop/MANIFEST.md
 !workspace/README.md
+!workshop/staging/.gitkeep
 
 # Round-trip / tool scratch (reports optional locally)
 workspace/roundtrip_*.json

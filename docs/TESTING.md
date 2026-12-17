@@ -47,6 +47,24 @@ When extract/inject or External Editor lands:
 - Prove **no-change** round trip (file hash and/or identical in-game smoke).
 - Every gameplay fix needs: repro steps, expected vs actual, rollback pointer to `refs/`.
 
+## Static importer tests (no TTS)
+
+```powershell
+python tools/test_static_importers.py
+```
+
+Checks: no `WebRequrest`; no `http://api.scryfall.com` in importer loci; Amuzet/`apiRnd` https; rikrassen PROD https hosts; Global https Scryfall.
+
+After script edits:
+
+```powershell
+python tools/tts_roundtrip.py inject --in refs/workshop/3525366816.json --src src --out workspace/TS_Save_MtgUpdate_Dev.json
+python tools/tts_roundtrip.py verify --a refs/workshop/3525366816.json --b workspace/TS_Save_MtgUpdate_Dev.json --report workspace/roundtrip_report.json
+.\workshop\Verify-SubscriptionIntact.ps1
+```
+
+Expect script deltas only on intentionally edited nodes; subscription SHA unchanged.
+
 ## M6 release checks
 
 - Credits present ([PUBLISHING.md](PUBLISHING.md))
