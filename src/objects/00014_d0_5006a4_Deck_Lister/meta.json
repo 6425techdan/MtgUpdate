@@ -11,8 +11,8 @@
   "Nickname": "Deck Lister",
   "has_LuaScript": true,
   "has_XmlUI": false,
-  "LuaScript_sha256": "4b4167d9873f5468b16728ddbe2e3a4484be643853cd9fc33ff13812c3d2e7bb",
+  "LuaScript_sha256": "6ed0ed8b25b85e61c4b3ea136a1d278b94c5ea0d7fd95c0746095e06797ac25a",
   "XmlUI_sha256": null,
-  "LuaScript_bytes": 2899,
+  "LuaScript_bytes": 2800,
   "XmlUI_bytes": 0
 }

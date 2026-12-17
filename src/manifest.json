@@ -280,9 +280,9 @@
       "Nickname": "Deck Lister",
       "has_LuaScript": true,
       "has_XmlUI": false,
-      "LuaScript_sha256": "4b4167d9873f5468b16728ddbe2e3a4484be643853cd9fc33ff13812c3d2e7bb",
+      "LuaScript_sha256": "6ed0ed8b25b85e61c4b3ea136a1d278b94c5ea0d7fd95c0746095e06797ac25a",
       "XmlUI_sha256": null,
-      "LuaScript_bytes": 2899,
+      "LuaScript_bytes": 2800,
       "XmlUI_bytes": 0,
       "rel_dir": "objects/00014_d0_5006a4_Deck_Lister"
     },
@@ -4700,9 +4700,9 @@
       "Nickname": "[00B4FF]MTG Importer[-] [EF8B06]DX[-]",
       "has_LuaScript": true,
       "has_XmlUI": false,
-      "LuaScript_sha256": "3d55f5340fe512f7d92367e3e2778727a1d8a8eaf07c4929af5dc9bf9ca2d0f7",
+      "LuaScript_sha256": "86f1546ef95ed90f7ddd1752b27919f04df6476427e80ed2379e8eab6eaeb813",
       "XmlUI_sha256": null,
-      "LuaScript_bytes": 51649,
+      "LuaScript_bytes": 53606,
       "XmlUI_bytes": 0,
       "rel_dir": "objects/00228_d0_80c03d_00B4FF_MTG_Importer_-_EF8B06_DX_-"
     },

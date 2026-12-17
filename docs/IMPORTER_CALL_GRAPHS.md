@@ -69,13 +69,15 @@ loadDeckFromScryfall
 ```
 
 Mats (`5aebeb` / `3ede22`): Scryfall ID / multiverse / set-num / search / named bases are already **https**.  
-**Static defects:** error-handling gaps are soft (BUG-004); no clear typo/protocol break like Amuzet.
+**Static fix BUG-004:** collection POST HTTP 200 + `object=="error"` now `printError` + unlock caller (was silent).
 
 ---
 
 ## 4. Deck Lister (`5006a4`)
 
-Helper / reimport messaging tied to Amuzet-style flows. No Scryfall `http://` API host found in static scan. Treat as secondary when Dan names the broken UI.
+Helper / reimport messaging tied to Amuzet-style flows. No Scryfall `http://` API host found in static scan.
+
+**Static fix BUG-012:** empty notebook (`#tabs==0`) no longer deadlocks on `proceed`/`Wait.condition` — always schedules the notebook tab after removing matching color tabs.
 
 ---
 

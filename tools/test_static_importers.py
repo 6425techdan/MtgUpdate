@@ -104,6 +104,30 @@ def main() -> None:
     if "http://api.scryfall.com" in gtext:
         errors.append("global LuaScript has http://api.scryfall.com")
 
+    # BUG-012 — Deck Lister must not wait on proceed that stays false when tabs empty
+    lister_matches = list(SRC.glob("objects/*5006a4*/LuaScript.lua"))
+    if not lister_matches:
+        errors.append("missing Deck Lister 5006a4 script")
+    else:
+        ltext = lister_matches[0].read_bytes().decode("utf-8")
+        if "local proceed=false" in ltext or (
+            "Wait.condition" in ltext and "return proceed" in ltext
+        ):
+            errors.append(
+                f"{lister_matches[0].relative_to(ROOT)}: empty-tabs proceed/Wait.condition pattern (BUG-012)"
+            )
+
+    # BUG-004 — DX collection error body should surface via printError
+    dx_matches = list(SRC.glob("objects/*80c03d*/LuaScript.lua"))
+    if not dx_matches:
+        errors.append("missing DX importer 80c03d script")
+    else:
+        dtext = dx_matches[0].read_bytes().decode("utf-8")
+        if "Scryfall collection error" not in dtext:
+            errors.append(
+                f"{dx_matches[0].relative_to(ROOT)}: missing collection error printError (BUG-004)"
+            )
+
     if errors:
         for e in errors:
             print(f"FAIL: {e}")
