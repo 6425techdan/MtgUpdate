@@ -1,0 +1,75 @@
+# Roadmap (M0–M7)
+
+Living checklist. Status detail lives in [../PROJECT_STATE.md](../PROJECT_STATE.md). Architecture decisions: [DECISIONS.md](DECISIONS.md).
+
+## M0 — Discovery and project initialization
+
+- [x] Inspect repository (was stub README only)
+- [x] Research Wrexz `3525366816` + Oops `2296042369` + TTS KB/API
+- [x] Confirm TeamDman link is a player guide, not source
+- [x] Provisional architecture: Option A (M0–M1); M2 gate toward C/D
+- [x] Repo docs foundation: `AGENTS.md`, `PROJECT_STATE.md`, essential `docs/*`, `prompts/*`, `.gitignore`
+- [x] Record confirmed local path for `3525366816.json` in `PROJECT_STATE.md`
+
+**Exit:** Coherent plan in-repo; missing local inputs listed; ready for local investigation.
+
+## M1 — Functional baseline
+
+- [ ] Locate Workshop JSON for `3525366816` (optional: `2296042369`)
+- [ ] Copy immutable snapshots to `refs/workshop/` + hashes + TTS version
+- [ ] Create isolated `workspace/` save (never edit subscription in place)
+- [ ] Smoke-test seats, importer open, one Kirby precon, draw/untap
+- [ ] Draft `docs/BASELINE_BEHAVIOR.md` (visible errors included)
+- [ ] Confirm original Workshop subscription still loads unchanged
+
+**Exit:** Editable isolated save + documented baseline behavior.
+
+## M2 — Reverse engineering and comparison
+
+- [ ] Inventory Global + object scripts / GUIDs from Wrexz JSON
+- [ ] Map Encoder / importer / Kirby dependencies
+- [ ] Diff vs Oops snapshot (size, object counts, script hashes, features)
+- [ ] Document architecture + regression risks (`docs/ARCHITECTURE.md` when ready)
+- [ ] **Architecture gate:** confirm A→C/D or switch to B ([DECISIONS.md](DECISIONS.md))
+
+**Exit:** Written inventory + explicit architecture choice for M3+.
+
+## M3 — Repeatable development workflow
+
+- [ ] Choose edit path: External Editor API and/or extract-inject tooling
+- [ ] Organize editable source under `src/` if extract path wins
+- [ ] Prove no-change round trip (hash or behavioral)
+- [ ] Document recovery from `refs/workshop/`
+
+**Exit:** Safe edit → load loop without corrupting refs.
+
+## M4 — Stabilization
+
+- [ ] Prioritize reproducible defects (importer, Kirby security, Cascade, TTS 2.0 perms)
+- [ ] Fix highest-impact issue with evidence + regression notes
+- [ ] Update [TESTING.md](TESTING.md) cases as needed
+
+**Exit:** At least one verified fix with rollback notes.
+
+## M5 — Enhancements
+
+- [ ] Prioritized UX / reliability / performance changes
+- [ ] Each change has acceptance criteria and rollback
+
+**Exit:** Agreed enhancement set shipped to the workspace save.
+
+## M6 — Independent release
+
+- [ ] Redistribution / credit review ([PUBLISHING.md](PUBLISHING.md))
+- [ ] Regression + multiplayer smoke
+- [ ] Workshop publish prep (prefer hidden / friends-only first)
+
+**Exit:** Independent Workshop item Dan controls (visibility as agreed).
+
+## M7 — Ongoing maintenance
+
+- [ ] Issue tracking habit
+- [ ] Watch Oops / Scryfall / TTS platform changes
+- [ ] Iterate releases
+
+**Exit:** Sustainable maintenance loop (ongoing).

@@ -1,0 +1,47 @@
+# TTS live trees — never commit wholesale
+**/My Games/Tabletop Simulator/
+**/Tabletop Simulator/
+
+# Workshop / save snapshots outside intentional refs/
+*.ttsmod
+Saves/
+Mods/
+
+# Allow only deliberate reference snapshots when added later
+# (uncomment when refs/workshop/*.json are intentionally tracked)
+# !refs/workshop/*.json
+
+# Secrets and local env
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*
+secrets*
+
+# OS / editor junk
+Thumbs.db
+Desktop.ini
+.DS_Store
+ehthumbs.db
+*~
+*.swp
+*.swo
+
+# OneDrive / sync noise
+*.tmp
+~$*
+*.lnk
+
+# Logs and local tool output
+*.log
+.cache/
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# Large binary dumps unless explicitly added
+*.png.bak
+*.jpg.bak
+*.obj.bak
