@@ -51,11 +51,14 @@ See [DEVELOPMENT_WORKFLOW.md](DEVELOPMENT_WORKFLOW.md), [ROUNDTRIP_EVIDENCE.md](
 
 ## M4 — Stabilization
 
-See [M4_HANDOFF.md](M4_HANDOFF.md), [BUG_TRACKER.md](BUG_TRACKER.md).
+See [M4_HANDOFF.md](M4_HANDOFF.md), [BUG_TRACKER.md](BUG_TRACKER.md), [IMPORTER_CALL_GRAPHS.md](IMPORTER_CALL_GRAPHS.md), [../workshop/README.md](../workshop/README.md).
 
 - [x] Prioritize defects in bug tracker (static + community)
 - [x] High-confidence static fix BUG-001 (`WebRequrest` → `WebRequest` in Card Importer 4.5) — **not in-game confirmed**
-- [ ] In-game verify BUG-001 + reproduce primary importer failure strand
+- [x] High-confidence static fix BUG-002 (Scryfall `http`→`https` + `apiRnd` base) — **not in-game confirmed**
+- [x] Workshop packaging helpers + [STEAM_PATHS.md](STEAM_PATHS.md) + PUBLISHING gap (repo→inject→Saves→Upload)
+- [x] Static importer tests (`tools/test_static_importers.py`)
+- [ ] In-game verify BUG-001 / BUG-002 + reproduce primary importer failure strand
 - [ ] Further Option-D fixes with evidence + regression notes
 - [ ] Update [TESTING.md](TESTING.md) cases as needed
 

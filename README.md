@@ -8,14 +8,14 @@ This repository holds **documentation, agent rules, and (later) extracted script
 
 See [PROJECT_STATE.md](PROJECT_STATE.md).
 
-**M4 (partial):** Bug tracker + static fix BUG-001 (Amuzet `WebRequrest` typo). In-game confirmation still open — [docs/BUG_TRACKER.md](docs/BUG_TRACKER.md). Large JSON remains **gitignored**.
+**M4 (partial):** Amuzet static fixes BUG-001 + BUG-002; Workshop staging helpers under [workshop/](workshop/). In-game confirmation still open — [docs/BUG_TRACKER.md](docs/BUG_TRACKER.md). Large JSON remains **gitignored**.
 
 ## Quickstart (humans)
 
 1. Read [AGENTS.md](AGENTS.md) if you use AI assistants on this repo.
 2. Subscribe to the Wrexz Workshop item and load it once in TTS.
-3. Confirm `Mods\Workshop\3525366816.json` exists (Documents or OneDrive Documents). See [docs/WORKSHOP.md](docs/WORKSHOP.md).
-4. Do **not** edit the subscription file in place. M1 will copy it to `refs/workshop/` and use an isolated workspace save.
+3. Confirm `Mods\Workshop\3525366816.json` exists (Documents or OneDrive Documents). See [docs/WORKSHOP.md](docs/WORKSHOP.md) / [docs/STEAM_PATHS.md](docs/STEAM_PATHS.md).
+4. Do **not** edit the subscription file in place. Develop via `src/` → inject → [workshop/Stage-DevSave.ps1](workshop/Stage-DevSave.ps1) → load `TS_Save_MtgUpdate_Dev` from Saved Games.
 
 ## Docs map
 
@@ -32,16 +32,17 @@ See [PROJECT_STATE.md](PROJECT_STATE.md).
 | [docs/ANALYSIS.md](docs/ANALYSIS.md) | M2 inventory of Wrexz JSON |
 | [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | Layers + A→C/D gate |
 | [docs/DECK_IMPORT_PATH.md](docs/DECK_IMPORT_PATH.md) | Import execution traces |
+| [docs/IMPORTER_CALL_GRAPHS.md](docs/IMPORTER_CALL_GRAPHS.md) | Importer call graphs |
+| [docs/STEAM_PATHS.md](docs/STEAM_PATHS.md) | Verified Steam / TTS Windows paths |
 | [docs/DEVELOPMENT_WORKFLOW.md](docs/DEVELOPMENT_WORKFLOW.md) | Extract / edit / inject |
 | [docs/BUG_TRACKER.md](docs/BUG_TRACKER.md) | Ranked defects / M4 status |
 | [docs/M4_HANDOFF.md](docs/M4_HANDOFF.md) | M4 procedure |
+| [workshop/](workshop/) | Stage Dev save / path helpers (no publish) |
 | [prompts/](prompts/) | Reusable agent task prompts |
 
 ## What this repo is not (yet)
 
-- No gameplay Lua checked in
-- No extract/inject build system
-- No Steam Workshop publish from this tree
+- No Steam Workshop publish from this tree (Dan + in-game Upload only)
 - The [TeamDman MTG TTS guide](https://github.com/TeamDman/Guides/blob/master/MTG/TabletopSimulator.md) linked from the original Workshop page is a **player guide**, not table source
 
 ## Credits

@@ -372,7 +372,7 @@ function setCard(wr,qTbl,originalData)
 				end
 
 			elseif json.layout=='art_series'then
-				WebRequest.get('http://api.scryfall.com/cards/named?fuzzy='..json.card_faces[1].name,function(request)
+				WebRequest.get('https://api.scryfall.com/cards/named?fuzzy='..json.card_faces[1].name,function(request)
           local locale_json = JSON.decode(request.text)
           if locale_json.object=='error' then
             Card(json,qTbl)
@@ -707,7 +707,7 @@ local DeckSites={
     else return a,function(wr,qTbl)Player[qTbl.color].broadcast('This MTGgoldfish url is malformated.\nOr unsupported contact Amuzet.')end end end,
   cubecobra=function(a)return a:gsub('cube/deck','cube/deck/download/mtgo'):gsub('?seat=', '/'),spawnDeck end
 }
-local apiRnd='http://api.scryfall.com/cards/random?q='
+local apiRnd='https://api.scryfall.com/cards/random?q='
 local apiSet=apiRnd..'is:booster+s:'
 function rarity(m,r,u)
   if math.random(1,m or 36)==1 then return'r:mythic'
@@ -783,36 +783,36 @@ Booster['cmm']=function(p)
 --Custom Booster Packs
 Booster.CMMDRAFT=function(qTbl)return Booster('cmm',true)end
 Booster.ADAMS=function(qTbl)
-  local pack,u={},'http://api.scryfall.com/cards/random?q=f:standard+'
+  local pack,u={},'https://api.scryfall.com/cards/random?q=f:standard+'
   for c in ('wubrg'):gmatch('.')do
     table.insert(pack,u..'r:common+c:'..c)end
   for i=1,5 do table.insert(pack,u..'r:common+-t:basic')end
   for i=1,3 do table.insert(pack,u..'r:uncommon')end
   table.insert(pack,u..rarity(8,1))
   table.insert(pack,u..'t:basic')
-  table.insert(pack,u:sub(1,39)..'(border:borderless+or+frame:showcase+or+set:plist)')
+  table.insert(pack,apiRnd..'(border:borderless+or+frame:showcase+or+set:plist)')
   if math.random(1,2)==1 then pack[#pack-1]=pack[#pack]end
   return pack end
 Booster.STANDARD=function(qTbl)
-  local pack,u={},'http://api.scryfall.com/cards/random?q=f:standard+'
+  local pack,u={},'https://api.scryfall.com/cards/random?q=f:standard+'
   for c in ('wubrg'):gmatch('.')do
     table.insert(pack,u..'r:common+c:'..c)end
   for i=1,5 do table.insert(pack,u..'r:common+-t:basic')end
   for i=1,3 do table.insert(pack,u..'r:uncommon')end
   table.insert(pack,u..rarity(8,1))
   table.insert(pack,u..'t:basic')
-  table.insert(pack,u:sub(1,39)..'(border:borderless+or+frame:showcase+or+set:plist)')
+  table.insert(pack,apiRnd..'(border:borderless+or+frame:showcase+or+set:plist)')
   if math.random(1,2)==1 then pack[#pack-1]=pack[#pack]end
   return pack end
 Booster.MANAMARKET=function(qTbl)
-  local pack,u={},'http://api.scryfall.com/cards/random?q=f:standard+'
+  local pack,u={},'https://api.scryfall.com/cards/random?q=f:standard+'
   for c in ('wubrg'):gmatch('.')do
     table.insert(pack,u..'r:common+c:'..c)end
   for i=1,5 do table.insert(pack,u..'r:common+-t:basic')end
   for i=1,3 do table.insert(pack,u..'r:uncommon')end
   table.insert(pack,u..rarity(8,1))
   table.insert(pack,u..'t:basic')
-  table.insert(pack,u:sub(1,39)..'(set:tafr+or+set:tstx+or+set:tkhm+or+set:tznr+or+set:sznr+or+set:tm21+or+set:tiko+or+set:tthb+or+set:teld)')
+  table.insert(pack,apiRnd..'(set:tafr+or+set:tstx+or+set:tkhm+or+set:tznr+or+set:sznr+or+set:tm21+or+set:tiko+or+set:tthb+or+set:teld)')
   for i=#pack-1,#pack do
     if math.random(1,2)==1 then
       pack[i]=u..'(border:borderless+or+frame:showcase+or+frame:extendedart+or+set:plist+or+set:sta)'
@@ -820,7 +820,7 @@ Booster.MANAMARKET=function(qTbl)
   return pack end
 Booster.PLANAR=function(qTbl)
 	--((t:plane or t:phenomenon) o:planeswalk) or 
-	local u='http://api.scryfall.com/cards/random?q='
+	local u='https://api.scryfall.com/cards/random?q='
 	local additional="+or+o:'planar+di'+or+o:'will+of+the+planeswalker'"
 	
 	local pack={
@@ -1137,11 +1137,11 @@ Importer=setmetatable({
   end,
 
   Legalities=function(qTbl)
-    WebRequest.get('http://api.scryfall.com/cards/named?fuzzy='..qTbl.name,function(wr)
+    WebRequest.get('https://api.scryfall.com/cards/named?fuzzy='..qTbl.name,function(wr)
         for f,l in pairs(JSON.decode(wr.text:match('"legalities":({[^}]+})')))do printToAll(l..' in '..f) end endLoop()end)end,
 
   Legal=function(qTbl)
-    WebRequest.get('http://api.scryfall.com/cards/named?fuzzy='..qTbl.name,function(wr)
+    WebRequest.get('https://api.scryfall.com/cards/named?fuzzy='..qTbl.name,function(wr)
         local n,s,t='','',JSON.decode(wr.text:match('"legalities":({[^}]+})'))
         for f,l in pairs(t)do if l=='legal'and s==''then s='[11ff11]'..f:sub(1,1):upper()..f:sub(2)..' Legal'
           elseif l=='not_legal'and s~=''then if n==''then n='Not Legal in:' end n=n..' '..f end end
@@ -1196,7 +1196,7 @@ Importer=setmetatable({
   end,
 
   Mystery=function(qTbl)
-    local t,url={},'http://api.scryfall.com/cards/random?q=set:mb1+'
+    local t,url={},'https://api.scryfall.com/cards/random?q=set:mb1+'
     for _,r in pairs({'common','uncommon'})do
       for _,c in pairs({'w','u','b','r','g'})do
         table.insert(t,url..('r:%s+c:%s+id:%s'):format(r,c,c))
@@ -1206,7 +1206,7 @@ Importer=setmetatable({
     table.insert(t,url..'c:m+-r:rare+-r:mythic')
     table.insert(t,url..'(r:rare+or+r:mythic)+frame:2015')
     table.insert(t,url..'(r:rare+or+r:mythic)+-frame:2015')
-    local fSlot={'http://api.scryfall.com/cards/random?q=set:cmb1','http://api.scryfall.com/cards/random?q=set:fmb1'}
+    local fSlot={'https://api.scryfall.com/cards/random?q=set:cmb1','https://api.scryfall.com/cards/random?q=set:fmb1'}
 
     qTbl.url='Mystery Booster'
     if qTbl.name:find('playtest')then

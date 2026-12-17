@@ -8,7 +8,7 @@ Priority: **P0** crash/clear defect → **P1** likely import/network → **P2** 
 | ID | Pri | Summary | Locus | Status |
 |----|-----|---------|-------|--------|
 | BUG-001 | P0 | `WebRequrest.get` typo (nil call) on `art_series` path | Amuzet Card Importer 4.5 GUID `e83081` | **fixed-static** — [fixes/BUG-001-webrequrrest.md](fixes/BUG-001-webrequrrest.md); `needs in-game test` |
-| BUG-002 | P1 | Mixed `http://` vs `https://` Scryfall API URLs | Amuzet `e83081` | open — `static`; may fail under TTS 2.0 / redirects |
+| BUG-002 | P1 | Mixed `http://` vs `https://` Scryfall API URLs | Amuzet `e83081` | **fixed-static** — [fixes/BUG-002-scryfall-https.md](fixes/BUG-002-scryfall-https.md); also fixed `u:sub(1,39)`→`apiRnd`; `needs in-game test` |
 | BUG-003 | P1 | rikrassen remote `/version` + `importer.lua` fetch / perms | GUIDs `ddf5de`/`222541` | open — `community report` + `static` hosts; `needs in-game test` |
 | BUG-004 | P1 | DX importer GitHub raw + Scryfall collection; no `.error` checks | GUID `80c03d` (+ mats) | open — `static` / `community report` |
 | BUG-005 | P1 | TTS 2.0 permission prompts for Scryfall/GitHub/rikrassen | Multiple | open — `community report` |
@@ -31,4 +31,5 @@ Until step 3–4 land, treat “deck importer broken” as multi-strand (BUG-006
 
 ## Code map
 
-See [DECK_IMPORT_PATH.md](DECK_IMPORT_PATH.md), [ANALYSIS.md](ANALYSIS.md).
+See [DECK_IMPORT_PATH.md](DECK_IMPORT_PATH.md), [IMPORTER_CALL_GRAPHS.md](IMPORTER_CALL_GRAPHS.md), [ANALYSIS.md](ANALYSIS.md).  
+Workshop staging helpers: [../workshop/README.md](../workshop/README.md).
