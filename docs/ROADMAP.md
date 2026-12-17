@@ -39,8 +39,8 @@ Checkbox roadmap for milestones M0–M7. Update status when work completes. Deta
 
 | Task | Status |
 |------|--------|
-| Locate local Workshop JSON for `3525366816` (optional `2296042369`) | [ ] |
-| Copy immutable snapshots into `refs/workshop/` + record hashes/TTS version | [ ] |
+| Locate local Workshop JSON for `3525366816` (optional `2296042369`) | [x] Wrexz found; Oops not subscribed |
+| Copy immutable snapshots into `refs/workshop/` + record hashes/TTS version | [ ] in progress |
 | Create isolated `workspace` save (Save As / copy) | [ ] |
 | Load isolated save; smoke-test seats, importer, one precon, draw/untap | [ ] |
 | Document baseline behavior + visible errors (`BASELINE_BEHAVIOR.md`) | [ ] |

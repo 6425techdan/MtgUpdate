@@ -13,37 +13,37 @@ Related: [`../docs/SETUP.md`](../docs/SETUP.md) · [`../docs/REFERENCES.md`](../
 | `workshop/3525366816.json` | Wrexz — MTG EDH 4 Players | Behavioral baseline snapshot |
 | `workshop/2296042369.json` | Oops — MTG 4 player table - scripted | Upstream diff reference |
 
-Status: **not yet captured** (`needs local files`).
+Status: **located on Danlake; repo copy pending**.
 
 ---
 
 ## Capture log
 
-Record each snapshot when added:
-
 ### 3525366816.json
 
 | Field | Value |
 |-------|-------|
-| Subscribe / capture date | |
-| Source path on disk | |
-| TTS version | |
-| File size (bytes) | |
-| SHA-256 | |
-| Copied by | |
-| Notes | |
+| Subscribe / capture date | Located 2026-12-16 (America/Chicago); LastWriteTime 2026-12-16 17:25:02 |
+| Source path on disk | `C:\Users\Danlake\Documents\My Games\Tabletop Simulator\Mods\Workshop\3525366816.json` |
+| TTS version | Save `VersionNumber` field `v14.2.1`; local autosaves show `v20.0.6` |
+| File size (bytes) | 45,178,659 |
+| SHA-256 | `B7728FF2405ADF8C9C54400D3868ABD94190B9FEBABFDAFDBD473D1DE3890E89` |
+| Thumbnail | `3525366816.png` — 124,701 B; SHA-256 `FE6CC4230A09DAADFD2EEEF6183B1C8F5853EB926AC90B9E36779C292AE8667F` |
+| Header | SaveName=`MTG EDH 4 Players`; GameMode=`MTG EDH 4-player (π)`; EpochTime=`1777939742` |
+| Copied by | Pending into `refs/workshop/` |
+| Notes | Documents path is local (not OneDrive). Do not edit subscription file in place. |
 
 ### 2296042369.json
 
 | Field | Value |
 |-------|-------|
-| Subscribe / capture date | |
-| Source path on disk | |
-| TTS version | |
-| File size (bytes) | |
-| SHA-256 | |
-| Copied by | |
-| Notes | |
+| Subscribe / capture date | Not present on Danlake as of 2026-12-16 |
+| Source path on disk | — |
+| TTS version | — |
+| File size (bytes) | — |
+| SHA-256 | — |
+| Copied by | — |
+| Notes | Subscribe + open once to materialize |
 
 ---
 

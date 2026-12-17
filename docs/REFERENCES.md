@@ -13,12 +13,15 @@ Claim labels: see [`../AGENTS.md`](../AGENTS.md).
 | Upstream reference | MTG 4 player table - scripted | Oops I Baked a Pie | `2296042369` | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=2296042369) | ~2.3 MB | Posted ~2020; features Cascade/Reveal/Fetch, importer (rikrassen), Encoder credits | `verified` / `observed` |
 | Behavioral baseline | MTG EDH 4 Players | Wrexz | `3525366816` | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3525366816) | ~23 MB | Reupload of Oops + Kirby with commander precons | `verified` |
 
-### Local snapshot capture (fill during M1)
+### Local snapshot capture
 
-| File | Captured | TTS version | SHA-256 | Path in repo | Label |
-|------|----------|-------------|---------|--------------|-------|
-| `3525366816.json` | — | — | — | `refs/workshop/3525366816.json` | `needs local files` |
-| `2296042369.json` | — | — | — | `refs/workshop/2296042369.json` | `needs local files` |
+| File | Captured | TTS / save version | SHA-256 | Path in repo | Label |
+|------|----------|--------------------|---------|--------------|-------|
+| `3525366816.json` | Located 2026-12-16 on Danlake; **repo copy pending** | save `v14.2.1` (autosaves `v20.0.6`) | `B7728FF2405ADF8C9C54400D3868ABD94190B9FEBABFDAFDBD473D1DE3890E89` | `refs/workshop/3525366816.json` (pending) | `verified` on disk |
+| `3525366816.png` | Same | — | `FE6CC4230A09DAADFD2EEEF6183B1C8F5853EB926AC90B9E36779C292AE8667F` | `refs/workshop/3525366816.png` (pending) | `verified` on disk |
+| `2296042369.json` | Not on machine | — | — | `refs/workshop/2296042369.json` | `verified` absent |
+
+**Source path (Wrexz):** `C:\Users\Danlake\Documents\My Games\Tabletop Simulator\Mods\Workshop\3525366816.json` (45,178,659 bytes).
 
 Provenance narrative: [`../refs/NOTES.md`](../refs/NOTES.md).
 
