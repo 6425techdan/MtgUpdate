@@ -17,8 +17,8 @@ Claim labels: see [`../AGENTS.md`](../AGENTS.md).
 
 | File | Captured | TTS / save version | SHA-256 | Path in repo | Label |
 |------|----------|--------------------|---------|--------------|-------|
-| `3525366816.json` | Located 2026-12-16 on Danlake; **repo copy pending** | save `v14.2.1` (autosaves `v20.0.6`) | `B7728FF2405ADF8C9C54400D3868ABD94190B9FEBABFDAFDBD473D1DE3890E89` | `refs/workshop/3525366816.json` (pending) | `verified` on disk |
-| `3525366816.png` | Same | — | `FE6CC4230A09DAADFD2EEEF6183B1C8F5853EB926AC90B9E36779C292AE8667F` | `refs/workshop/3525366816.png` (pending) | `verified` on disk |
+| `3525366816.json` | 2026-12-16; in repo via LFS @ `11f9832` | save `v14.2.1` (autosaves `v20.0.6`) | `B7728FF2405ADF8C9C54400D3868ABD94190B9FEBABFDAFDBD473D1DE3890E89` | `refs/workshop/3525366816.json` | `verified` |
+| `3525366816.png` | Same | — | `FE6CC4230A09DAADFD2EEEF6183B1C8F5853EB926AC90B9E36779C292AE8667F` | `refs/workshop/3525366816.png` | `verified` |
 | `2296042369.json` | Not on machine | — | — | `refs/workshop/2296042369.json` | `verified` absent |
 
 **Source path (Wrexz):** `C:\Users\Danlake\Documents\My Games\Tabletop Simulator\Mods\Workshop\3525366816.json` (45,178,659 bytes).

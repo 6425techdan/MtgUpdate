@@ -8,9 +8,9 @@ Living project status for Project Magic (`MtgUpdate`). Update at the end of ever
 
 ## Current milestone
 
-**M0 complete → entering M1** (docs on PR [#1](https://github.com/6425techdan/MtgUpdate/pull/1); Wrexz JSON located on Danlake)
+**M1 — Functional baseline** (in progress; M0 docs + Wrexz snapshot on PR [#1](https://github.com/6425techdan/MtgUpdate/pull/1))
 
-Focus: copy immutable Wrexz snapshot into `refs/workshop/`, create isolated workspace save, smoke-test in TTS.
+Focus: create isolated workspace Save As, smoke-test in TTS, document baseline behavior.
 
 **Product intent (confirmed):** 1:1 clone/recreate the Wrexz Workshop table as an independently owned baseline, then fix bugs and add features. Forking/reuploading Workshop items is a common TTS pattern; treat subscription JSON → isolated save → own Workshop ID as the acquisition path (not a traditional git fork).
 
@@ -24,6 +24,7 @@ Focus: copy immutable Wrexz snapshot into `refs/workshop/`, create isolated work
 - [x] Provisional architecture recommendation: Option A for M0–M1; M2 gate toward C/D ([`docs/DECISIONS.md`](docs/DECISIONS.md))
 - [x] Authorize + create `AGENTS.md`, essential `docs/*`, `prompts/*`, config; push via PR #1
 - [x] Locate local `3525366816.json` on Danlake (`verified` 2026-12-16)
+- [x] Copy immutable snapshot + thumbnail into `refs/workshop/` (LFS; SHA-256 verified)
 
 ---
 
@@ -58,8 +59,7 @@ None filed in-repo yet. Community-reported candidates (not yet reproduced locall
 
 | Blocker | Blocks | Owner |
 |---------|--------|-------|
-| `3525366816.json` not yet copied into `refs/workshop/` | Immutable git snapshot | Agent (Danlake) |
-| Isolated `workspace` save not created | Editable baseline | Dan / agent assist |
+| Isolated `workspace` save not created | Editable baseline | **Dan** (TTS Save As) |
 | Optional: local `2296042369.json` | M2 upstream diff | Dan (subscribe + open once) |
 
 ---
@@ -88,7 +88,8 @@ None in-game smoke tests yet. Wrexz Workshop file present on disk with header Sa
 |------|------|--------|
 | `C:\Users\Danlake\Documents\My Games\Tabletop Simulator\Mods\Workshop\3525366816.json` | Live subscription JSON | **Found** — 45,178,659 B; SHA-256 `B7728FF2405ADF8C9C54400D3868ABD94190B9FEBABFDAFDBD473D1DE3890E89` |
 | `...\Workshop\3525366816.png` | Thumbnail | **Found** — 124,701 B |
-| `refs/workshop/3525366816.json` | Immutable Wrexz snapshot | **Pending copy into repo** |
+| `refs/workshop/3525366816.json` | Immutable Wrexz snapshot | **Present** (Git LFS; SHA verified) |
+| `refs/workshop/3525366816.png` | Thumbnail | **Present** |
 | `refs/workshop/2296042369.json` | Immutable Oops snapshot | **Missing** — not subscribed locally |
 | `workspace/` | Isolated editable save | Not created |
 | TTS install | Runtime | `G:\SteamLibrary\steamapps\common\Tabletop Simulator` |
@@ -111,5 +112,6 @@ Documents path is local (`C:\Users\Danlake\Documents`); OneDrive TTS folders abs
 
 ## Next actionable task
 
-1. **Agent (in progress):** Copy `3525366816.json` + `.png` into `refs/workshop/`, update [`refs/NOTES.md`](refs/NOTES.md), push to PR branch.
-2. **Dan (M1 manual):** In TTS, **Save As** an isolated copy of the Wrexz table (do not edit the subscription file). Optionally subscribe to [Oops `2296042369`](https://steamcommunity.com/sharedfiles/filedetails/?id=2296042369) and open once for upstream diff later.
+**Dan (required for M1):** In TTS, load [MTG EDH 4 Players](https://steamcommunity.com/sharedfiles/filedetails/?id=3525366816), then **Save As** an isolated development save (e.g. name `MtgUpdate Dev`). Do **not** edit the Workshop subscription file in place.
+
+Optional next: subscribe to [Oops `2296042369`](https://steamcommunity.com/sharedfiles/filedetails/?id=2296042369) and open once for later M2 diff.
