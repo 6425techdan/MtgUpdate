@@ -15,14 +15,14 @@ Living checklist. Status detail lives in [../PROJECT_STATE.md](../PROJECT_STATE.
 
 ## M1 — Functional baseline
 
-- [ ] Locate Workshop JSON for `3525366816` (optional: `2296042369`)
-- [ ] Copy immutable snapshots to `refs/workshop/` + hashes + TTS version
-- [ ] Create isolated `workspace/` save (never edit subscription in place)
-- [ ] Smoke-test seats, importer open, one Kirby precon, draw/untap
-- [ ] Draft `docs/BASELINE_BEHAVIOR.md` (visible errors included)
-- [ ] Confirm original Workshop subscription still loads unchanged
+- [x] Locate Workshop JSON for `3525366816` (optional Oops still missing)
+- [x] Copy immutable snapshot to `refs/workshop/` + [MANIFEST.md](../refs/workshop/MANIFEST.md) (JSON gitignored; Steam/Unity metadata recorded)
+- [x] Create isolated `workspace/` + TTS Saves copy (never edit subscription in place)
+- [x] Draft `docs/BASELINE_BEHAVIOR.md` (load steps + Workshop-comment observations)
+- [ ] Smoke-test seats, importer open, one Kirby precon, draw/untap (`needs in-game test`)
+- [ ] Confirm original Workshop subscription still loads unchanged in TTS (`needs in-game test`)
 
-**Exit:** Editable isolated save + documented baseline behavior.
+**Exit:** Editable isolated save + documented baseline behavior (in-game smoke still open).
 
 ## M2 — Reverse engineering and comparison
 

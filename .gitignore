@@ -7,9 +7,11 @@
 Saves/
 Mods/
 
-# Allow only deliberate reference snapshots when added later
-# (uncomment when refs/workshop/*.json are intentionally tracked)
-# !refs/workshop/*.json
+# Large Workshop/save JSON lives on disk for local work; track MANIFEST only
+refs/workshop/*.json
+workspace/*.json
+!refs/workshop/MANIFEST.md
+!workspace/README.md
 
 # Secrets and local env
 .env

@@ -8,9 +8,9 @@ This repository holds **documentation, agent rules, and (later) extracted script
 
 See [PROJECT_STATE.md](PROJECT_STATE.md).
 
-**Blocker for engineering:** local Workshop JSON for `3525366816` on a Windows machine with Steam + TTS.
+**M1:** Immutable Wrexz snapshot is on disk under `refs/workshop/` (large JSON **gitignored**; see [refs/workshop/MANIFEST.md](refs/workshop/MANIFEST.md)). Isolated workspace instructions: [workspace/README.md](workspace/README.md). In-game smoke still needs a local TTS pass ([docs/BASELINE_BEHAVIOR.md](docs/BASELINE_BEHAVIOR.md)).
 
-**Provisional architecture:** Option A (develop from Wrexz) through M1; re-evaluate toward modular isolation (C) and component replacement (D) at M2. Details: [docs/DECISIONS.md](docs/DECISIONS.md), [docs/ROADMAP.md](docs/ROADMAP.md).
+**Provisional architecture:** Option A (Wrexz = behavioral/target baseline; multi-source composite) through M1; M2+ reverse-engineers strands toward C/D. Details: [docs/DECISIONS.md](docs/DECISIONS.md), [docs/ROADMAP.md](docs/ROADMAP.md), [docs/M2_HANDOFF.md](docs/M2_HANDOFF.md).
 
 ## Quickstart (humans)
 
