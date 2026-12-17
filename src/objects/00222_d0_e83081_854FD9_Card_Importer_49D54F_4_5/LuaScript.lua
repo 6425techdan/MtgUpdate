@@ -372,7 +372,7 @@ function setCard(wr,qTbl,originalData)
 				end
 
 			elseif json.layout=='art_series'then
-				WebRequrest.get('http://api.scryfall.com/cards/named?fuzzy='..json.card_faces[1].name,function(request)
+				WebRequest.get('http://api.scryfall.com/cards/named?fuzzy='..json.card_faces[1].name,function(request)
           local locale_json = JSON.decode(request.text)
           if locale_json.object=='error' then
             Card(json,qTbl)

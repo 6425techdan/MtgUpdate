@@ -1,54 +1,46 @@
 # Project state
 
-**Last updated:** 2026-12-16 (America/Chicago) — M3 round-trip tooling  
-**Current milestone:** **M3** complete → **M4** first verified fix  
+**Last updated:** 2026-12-16 (America/Chicago) — M4 partial (static fix BUG-001)  
+**Current milestone:** **M4** partially complete — one static P0 fix shipped; in-game confirmation + other importer bugs still open  
 **Repo:** [github.com/6425techdan/MtgUpdate](https://github.com/6425techdan/MtgUpdate)
 
 ## Status summary
 
-M3 extract/inject tooling proves **no-change round trip**: `scripts_equal` + `parsed_trees_equal` (`verified`). Raw file SHA differs benignly (JSON formatting). Editable sources live under `src/`. Subscription Workshop file untouched. Next: M4 defect fix with evidence ([docs/M4_HANDOFF.md](docs/M4_HANDOFF.md)).
-
-**Lineage:** Multi-source composite (D007). Architecture: A → C + D (D004/D008).
+M3 round-trip tooling remains green. M4 added [docs/BUG_TRACKER.md](docs/BUG_TRACKER.md) and applied **BUG-001**: typo `WebRequrest` → `WebRequest` in Amuzet Card Importer 4.5 (`e83081`). Inject shows a single-script delta. **Not claimed fixed in-game.** Remaining importer/Kirby/TTS2 issues need Dan repro.
 
 ## Blocker status
 
 | Need | Detail |
 |------|--------|
-| Round-trip tooling | **Done** — see [docs/ROUNDTRIP_EVIDENCE.md](docs/ROUNDTRIP_EVIDENCE.md) |
-| In-game smoke / which importer fails | Still `needs in-game test` (blocks choosing M4 target) |
-| Oops JSON | Still missing (optional for B) |
+| In-game confirm BUG-001 | Art-series (or layout path) import via Card Importer 4.5 |
+| Which UI is “deck importer broken” | rikrassen vs Amuzet vs DX — `needs in-game test` |
+| Oops JSON | Still missing (optional) |
 
 ## Milestone checklist
 
-### M0–M2
-- [x] Docs, baseline snapshot, static inventory, A→C/D gate
+### M0–M3
+- [x] Docs, snapshot, inventory, A→C/D gate, extract/inject round trip
 
-### M3 — Repeatable workflow
-- [x] `src/` layout (global + 246 scripted object nodes)
-- [x] `tools/tts_roundtrip.py` extract / inject / verify
-- [x] No-change round trip proven (parsed tree + script hashes)
-- [x] [docs/DEVELOPMENT_WORKFLOW.md](docs/DEVELOPMENT_WORKFLOW.md) + recovery notes
-- [x] M4 handoff
-
-### M4 — Stabilization (next)
-- [ ] Reproduce one defect in TTS
-- [ ] Fix owning `src/` files; inject + verify; in-game confirm
-- [ ] Regression note
+### M4 — Stabilization (partial)
+- [x] Bug tracker + ranked hypotheses
+- [x] Static review of import/WebRequest paths
+- [x] One high-confidence static fix (BUG-001) + inject delta check
+- [ ] In-game verification of BUG-001
+- [ ] Repro-driven fix for primary “importer broken” report (if different strand)
 
 ## Architecture stance
 
-**A** runtime baseline · **C** isolate strands · **D** per-GUID fixes · **B** deferred
+**A** baseline · **C** isolation · **D** per-GUID fixes (BUG-001 is Option D on Amuzet strand)
 
 ## File / hash log
 
-| Artifact | SHA-256 / note |
-|----------|----------------|
-| Wrexz ref + subscription | `B7728FF2405ADF8C9C54400D3868ABD94190B9FEBABFDAFDBD473D1DE3890E89` (match) |
-| Round-trip | PASS — [docs/ROUNDTRIP_EVIDENCE.md](docs/ROUNDTRIP_EVIDENCE.md) |
-| `src/` | ~1.8 MB extracted scripts (tracked) |
-| Large JSON | gitignored |
+| Artifact | Note |
+|----------|------|
+| Subscription / ref | SHA `B7728FF2…0E89` unchanged |
+| Fixed script | `src/objects/00222_…_e83081_…/LuaScript.lua` |
+| Workspace inject | `workspace/TS_Save_MtgUpdate_Dev.json` (gitignored) |
 
 ## Next action
 
-**Dan:** In-game smoke — note which importer/object fails (rikrassen vs Amuzet vs DX) + TTS UI version.  
-**Agents:** After repro, M4 per [docs/M4_HANDOFF.md](docs/M4_HANDOFF.md).
+**Dan (~15 min):** Load injected workspace save; exercise Card Importer 4.5 art-series path; separately try rikrassen + DX and note errors/permissions.  
+**Agents:** After repro, continue M4 on the failing strand only.

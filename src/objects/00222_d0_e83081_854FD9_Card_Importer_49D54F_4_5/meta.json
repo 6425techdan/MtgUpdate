@@ -11,8 +11,8 @@
   "Nickname": "[854FD9]Card Importer [49D54F]4.5",
   "has_LuaScript": true,
   "has_XmlUI": false,
-  "LuaScript_sha256": "ae1ee0ffe159e37e2fbf9f33178dcbd82c2b2b4280e535980e14ea20632024c0",
+  "LuaScript_sha256": "92d9ff7c0414ebfe3b5e3ae2d6321dc8b0d03c22c02e35c8a807c79dc1584d8d",
   "XmlUI_sha256": null,
-  "LuaScript_bytes": 62611,
+  "LuaScript_bytes": 62613,
   "XmlUI_bytes": 0
 }

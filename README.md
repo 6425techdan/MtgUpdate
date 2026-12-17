@@ -8,7 +8,7 @@ This repository holds **documentation, agent rules, and (later) extracted script
 
 See [PROJECT_STATE.md](PROJECT_STATE.md).
 
-**M3:** Extract/inject round trip proven (`tools/tts_roundtrip.py`, sources in `src/`). See [docs/DEVELOPMENT_WORKFLOW.md](docs/DEVELOPMENT_WORKFLOW.md). Next: [docs/M4_HANDOFF.md](docs/M4_HANDOFF.md). In-game smoke still open. Large JSON remains **gitignored**.
+**M4 (partial):** Bug tracker + static fix BUG-001 (Amuzet `WebRequrest` typo). In-game confirmation still open — [docs/BUG_TRACKER.md](docs/BUG_TRACKER.md). Large JSON remains **gitignored**.
 
 ## Quickstart (humans)
 
@@ -33,7 +33,8 @@ See [PROJECT_STATE.md](PROJECT_STATE.md).
 | [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | Layers + A→C/D gate |
 | [docs/DECK_IMPORT_PATH.md](docs/DECK_IMPORT_PATH.md) | Import execution traces |
 | [docs/DEVELOPMENT_WORKFLOW.md](docs/DEVELOPMENT_WORKFLOW.md) | Extract / edit / inject |
-| [docs/M4_HANDOFF.md](docs/M4_HANDOFF.md) | Next: first verified fix |
+| [docs/BUG_TRACKER.md](docs/BUG_TRACKER.md) | Ranked defects / M4 status |
+| [docs/M4_HANDOFF.md](docs/M4_HANDOFF.md) | M4 procedure |
 | [prompts/](prompts/) | Reusable agent task prompts |
 
 ## What this repo is not (yet)

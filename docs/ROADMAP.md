@@ -51,13 +51,15 @@ See [DEVELOPMENT_WORKFLOW.md](DEVELOPMENT_WORKFLOW.md), [ROUNDTRIP_EVIDENCE.md](
 
 ## M4 — Stabilization
 
-See [M4_HANDOFF.md](M4_HANDOFF.md).
+See [M4_HANDOFF.md](M4_HANDOFF.md), [BUG_TRACKER.md](BUG_TRACKER.md).
 
-- [ ] Prioritize reproducible defects (importer, Kirby security, Cascade, TTS 2.0 perms)
-- [ ] Fix highest-impact issue with evidence + regression notes
+- [x] Prioritize defects in bug tracker (static + community)
+- [x] High-confidence static fix BUG-001 (`WebRequrest` → `WebRequest` in Card Importer 4.5) — **not in-game confirmed**
+- [ ] In-game verify BUG-001 + reproduce primary importer failure strand
+- [ ] Further Option-D fixes with evidence + regression notes
 - [ ] Update [TESTING.md](TESTING.md) cases as needed
 
-**Exit:** At least one verified fix with rollback notes.
+**Exit:** At least one **in-game** verified fix with rollback notes (static-only ≠ exit).
 
 ## M5 — Enhancements
 
