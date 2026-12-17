@@ -26,17 +26,20 @@ Living checklist. Status detail lives in [../PROJECT_STATE.md](../PROJECT_STATE.
 
 ## M2 — Reverse engineering and comparison
 
-Wrexz is the **behavioral/target** baseline, not sole provenance. M2+ reverse-engineers a **multi-source composite** (Oops + rikrassen importer + Kirby/precons + Encoder/modules + credited assets — [REFERENCES.md](REFERENCES.md), [DECISIONS.md](DECISIONS.md) D007).
+Wrexz is the **behavioral/target** baseline, not sole provenance. M2+ reverse-engineers a **multi-source composite** (Oops + rikrassen importer + Kirby/precons + Encoder/modules + credited assets — [REFERENCES.md](REFERENCES.md), [DECISIONS.md](DECISIONS.md) D007). Deliverables: [ANALYSIS.md](ANALYSIS.md), [ARCHITECTURE.md](ARCHITECTURE.md), [DECK_IMPORT_PATH.md](DECK_IMPORT_PATH.md).
 
-- [ ] Inventory Global + object scripts / GUIDs from Wrexz JSON
-- [ ] Map components back to incorporated projects (Encoder / importer / Kirby / room / other credits)
-- [ ] Diff vs Oops snapshot (size, object counts, script hashes, features)
-- [ ] Document architecture + regression risks (`docs/ARCHITECTURE.md` when ready)
-- [ ] **Architecture gate:** confirm A→C/D or switch to B ([DECISIONS.md](DECISIONS.md))
+- [x] Inventory Global + object scripts / GUIDs / URLs from Wrexz JSON
+- [x] Map components back to incorporated projects (Encoder / plural importers / Kirby / morph / …)
+- [x] Diff vs Oops snapshot — **blocked** (Oops JSON missing); see [DIFF_OOPS_VS_WREXZ.md](DIFF_OOPS_VS_WREXZ.md)
+- [x] Document architecture + regression risks ([ARCHITECTURE.md](ARCHITECTURE.md))
+- [x] **Architecture gate:** A baseline → C isolation + D hotfixes; B deferred ([DECISIONS.md](DECISIONS.md) D004/D008)
+- [x] M3 handoff ([M3_HANDOFF.md](M3_HANDOFF.md))
 
 **Exit:** Written inventory tying hotspots to lineage strands + explicit architecture choice for M3+.
 
 ## M3 — Repeatable development workflow
+
+See [M3_HANDOFF.md](M3_HANDOFF.md).
 
 - [ ] Choose edit path: External Editor API and/or extract-inject tooling
 - [ ] Organize editable source under `src/` if extract path wins

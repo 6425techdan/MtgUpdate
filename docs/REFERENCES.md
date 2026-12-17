@@ -17,7 +17,7 @@ Redistribution / permission status for incorporated pieces is **`unknown`** unle
 
 ## Attribution / incorporated projects register
 
-Sources: Workshop descriptions (`verified` fetch 2026-12-16) and discovery assessment. Links added only where publicly known; many credits are names only on the Workshop page.
+Sources: Workshop descriptions (`verified` fetch 2026-12-16), discovery assessment, and **M2 static inventory** of Wrexz JSON ([ANALYSIS.md](ANALYSIS.md)).
 
 ### From Wrexz description (`3525366816`)
 
@@ -26,7 +26,21 @@ Sources: Workshop descriptions (`verified` fetch 2026-12-16) and discovery asses
 | Oops I Baked a Pie — MTG 4 player table (`2296042369`) | Stated base: “Reupload Of Oops… with added Kirby…” | `unknown` (no clear OSS license; `observed` via related project notices) |
 | Kirby (commander precon content) | Bundled precons; major size delta vs Oops | `unknown` (origin/author of Kirby pack not spelled out on Wrexz page) |
 
-Wrexz page does **not** re-list the Oops kudos chain; those components are still expected inside the composite via the Oops base (`inference`).
+### M2 JSON mapping (Wrexz file evidence)
+
+| Strand | In-save evidence | Redistribution / permission |
+|--------|------------------|------------------------------|
+| Kirby / “Commander Kriby” bag `8b870b` | 161 precon bags; ~16k nested cards (`verified`) | `unknown` |
+| rikrassen importer | GUIDs `ddf5de`/`222541`; hosts `importer.rikrassen.xyz` / `importer-static.rikrassen.xyz` | `unknown` |
+| Amuzet Card Importer 4.5 | GUID `e83081`; Scryfall + Moxfield APIs | `unknown` |
+| DXHHH101 MTG Importer (+ deck mats) | GUID `80c03d` (+ `5aebeb`/`3ede22`); GitHub `DXHHH101/TabletopSimulatorScripts` | `unknown` |
+| DXHHH101 morph | “Morphin' Time” `ad044a` | `unknown` |
+| Jophire / Tipsy Hobbit Encoder | GUID `02e062`; raw GitHub Encoder Core | `unknown` |
+| TyrantNomad Easy Modules Unified | GUID `b93b40` (largest object script) | `unknown` |
+| Sticker Encoder | GUID `c5ea55` (likely zachstover lineage) | `unknown` |
+| Global Oops-style table script | 92,937 B Global Lua + XmlUI search panels | `unknown` |
+
+Wrexz page does **not** re-list the Oops kudos chain; M2 shows those strands (and **extra** importers) embedded in the composite (`verified`).
 
 ### From Oops description (`2296042369`) — kudos / incorporated
 
@@ -43,7 +57,7 @@ Wrexz page does **not** re-list the Oops kudos chain; those components are still
 | Wizards of the Coast | Fan Content Policy disclaimer (card IP) | Fan-content constraints apply; not a code license |
 | TeamDman guide (linked “text guide”) | Player how-to — **not** table source | N/A for Lua/JSON provenance |
 
-Oops also states components/scripts were pulled from “a bunch of other tables and mods” beyond the named list (`verified` description text) — treat the register as **incomplete until M2 inventory**.
+Oops also states components/scripts were pulled from “a bunch of other tables and mods” beyond the named list (`verified` description text). M2 reduced unknowns for **named** hotspots; unnamed strands may remain.
 
 ### Related public repos (patterns only — not drop-in Wrexz)
 
@@ -51,7 +65,11 @@ Oops also states components/scripts were pulled from “a bunch of other tables 
 |---------|-----|-----------|
 | klrmngr/mtg-edh-4player | https://github.com/klrmngr/mtg-edh-4player | Modular Lua; χ fork of Oops lineage (`observed`) |
 | EggsLeggs/riftbound-tcg-tts | https://github.com/EggsLeggs/riftbound-tcg-tts | extract/inject; notes unclear OSS on original (`observed`) |
-| Amuzet/Tabletop-Simulator-Scripts | https://github.com/Amuzet/Tabletop-Simulator-Scripts | Related Magic importer scripts (`observed`) |
+| Amuzet/Tabletop-Simulator-Scripts | https://github.com/Amuzet/Tabletop-Simulator-Scripts | Related Magic importer scripts (`observed`); URL referenced in-save |
+| Jophire Encoder (raw) | https://github.com/Jophire/Tabletop-Simulator-Workshop-Items | Encoder Core URLs in-save (`verified`) |
+| TyrantNomad TTS-MTG-Modules | https://github.com/TyrantNomad/TTS-MTG-Modules | unifiedModules.lua referenced in-save (`verified`) |
+| DXHHH101 TabletopSimulatorScripts | https://github.com/DXHHH101/TabletopSimulatorScripts | MTGImporter + morph update URLs in-save (`verified`) |
+| rikrassen importer (hosted) | https://importer.rikrassen.xyz | PROD API used by GUIDs `ddf5de`/`222541` (`verified`) |
 
 ## Player guide (not source)
 

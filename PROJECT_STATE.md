@@ -1,83 +1,62 @@
 # Project state
 
-**Last updated:** 2026-12-16 (America/Chicago) — M1 baseline capture  
-**Current milestone:** **M1** largely complete (docs/snapshots); in-game smoke → Dan → then **M2** inventory  
+**Last updated:** 2026-12-16 (America/Chicago) — M2 reverse engineering  
+**Current milestone:** **M2** complete (static) → **M3** workflow next; in-game smoke still open for Dan  
 **Repo:** [github.com/6425techdan/MtgUpdate](https://github.com/6425techdan/MtgUpdate)
 
 ## Status summary
 
-M0 docs are on `origin/main`. M1 copied an immutable Wrexz snapshot to `refs/workshop/` (JSON **gitignored**; [refs/workshop/MANIFEST.md](refs/workshop/MANIFEST.md) tracked), created isolated workspace + TTS Saves copies, and drafted [docs/BASELINE_BEHAVIOR.md](docs/BASELINE_BEHAVIOR.md). Subscription Workshop file was **not** modified. In-game smoke still `needs in-game test`.
+M2 inventoried local gitignored Wrexz JSON: Global/object scripts, URLs, Kirby bag, plural importers. Docs: [docs/ANALYSIS.md](docs/ANALYSIS.md), [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md), [docs/DECK_IMPORT_PATH.md](docs/DECK_IMPORT_PATH.md). Architecture gate: **A baseline → C isolation + D hotfixes** ([docs/DECISIONS.md](docs/DECISIONS.md) D004/D008). Oops compare **blocked** (no `2296042369.json`). No subscription file edits; no in-game tests claimed.
 
-**Lineage note:** Wrexz is the desired end-state product, but the table is a **multi-source composite** (Oops base, rikrassen importer, Kirby/precons, credited Encoder/modules/assets). M2+ reverse-engineers that composite — Wrexz is behavioral/target baseline, not sole provenance ([docs/REFERENCES.md](docs/REFERENCES.md), [docs/DECISIONS.md](docs/DECISIONS.md) D007).
+**Lineage note:** Multi-source composite (D007). Kirby in-file nickname is **Commander Kriby** (`8b870b`).
 
 ## Blocker status
 
 | Need | Detail |
 |------|--------|
-| Local Wrexz Workshop JSON | **Found + copied** to `refs/workshop/` |
-| Optional Oops JSON | Still missing |
-| In-game smoke + TTS UI version | Pending Dan |
-| Git large JSON | Intentionally **not** committed (~43 MB gitignored) |
+| Wrexz JSON | Present under `refs/workshop/` (gitignored) |
+| Oops JSON | Missing — blocks formal Oops↔Wrexz diff |
+| In-game smoke | Still `needs in-game test` |
+| M3 tooling | Not started — see [docs/M3_HANDOFF.md](docs/M3_HANDOFF.md) |
 
 ## Milestone checklist (living)
 
-### M0 — Discovery / docs foundation
-- [x] Inspect stub repo; research Workshop + TTS domain
-- [x] Provisional architecture: Option A for M0–M1; M2 gate toward C/D
-- [x] Author `AGENTS.md`, `PROJECT_STATE.md`, essential `docs/*`, `prompts/*`, `.gitignore`
-- [x] Confirm local path (+ size) for `3525366816.json`
-- [x] Push M0 commits to `origin/main`
+### M0 — Docs foundation
+- [x] Complete (on `origin/main`)
 
 ### M1 — Functional baseline
-- [x] Locate Workshop JSON for `3525366816` (Oops still missing)
-- [x] Copy immutable snapshot → `refs/workshop/` + MANIFEST (hashes; Steam/Unity metadata)
-- [x] Create isolated `workspace/` + TTS `Saves\TS_Save_MtgUpdate_Dev.json` (subscription untouched)
-- [x] Draft `docs/BASELINE_BEHAVIOR.md` (load steps + Workshop-comment observations)
-- [ ] In-game smoke-test seats / importer / Kirby / draw-untap (`needs in-game test`)
-- [ ] Confirm original Workshop subscription still loads in TTS UI (`needs in-game test`; file hash still matches snapshot)
-- [ ] Optional: capture Oops `2296042369.json`
+- [x] Snapshot + MANIFEST + workspace copies
+- [x] `docs/BASELINE_BEHAVIOR.md` drafted
+- [ ] In-game smoke (`needs in-game test`)
+- [ ] Optional Oops capture
+
+### M2 — Reverse engineering
+- [x] Inventory Global + object scripts / GUIDs / URLs
+- [x] Map strands (Kirby, rikrassen, Amuzet, DX, Encoder, Tyrant, morph, …)
+- [x] Document architecture + import paths
+- [x] Architecture gate writeup (A→C with D; B deferred)
+- [x] Oops diff blocked & documented
+- [x] M3 handoff written
 
 ### Later
-M2 inventory — see [docs/M2_HANDOFF.md](docs/M2_HANDOFF.md) and [docs/ROADMAP.md](docs/ROADMAP.md).
+M3 round-trip workflow · M4 first verified fix · …
 
 ## Architecture stance
 
-**Active:** Option **A** (Wrexz = behavioral/target baseline).  
-**Composite:** Multi-source reverse engineering from M2+ (D007).  
-**Gate:** End of M2 — prefer A→C with D for broken modules; revisit B only if needed.
-
-## Known risks (from discovery)
-
-- TTS 2.0 permission / networking prompts (`community report`)
-- Deck importer / Kirby / Scryfall-related breakage (`community report` on Wrexz)
-- Each incorporated project’s redistribution status `unknown` until verified
-- Wrexz may lag Oops fixes; large Kirby bundle → noisy diffs
-- Incomplete credit chain — M2 inventory must expand the register
+**Runtime baseline:** Option **A** (Wrexz).  
+**Evolution:** Option **C** (layer isolation) + Option **D** (per-GUID hotspot fixes).  
+**Option B:** Deferred until Oops JSON exists.
 
 ## File / hash log
 
 | Artifact | Path | SHA-256 | Notes |
 |----------|------|---------|-------|
-| Wrexz subscription (do not edit) | `C:\Users\Danlake\Documents\My Games\Tabletop Simulator\Mods\Workshop\3525366816.json` | `B7728FF2405ADF8C9C54400D3868ABD94190B9FEBABFDAFDBD473D1DE3890E89` | mtime 2026-12-16 5:25:02 PM America/Chicago |
-| Repo ref copy (gitignored) | `refs/workshop/3525366816.json` | same | Match verified after copy |
-| Workspace (gitignored) | `workspace/TS_Save_MtgUpdate_Dev.json` | same | Isolated edit target |
-| TTS Saves copy | `…\Saves\TS_Save_MtgUpdate_Dev.json` | same | May need in-game Save As to appear in UI |
-| Oops | *missing* | — | Optional for M2 |
-| Manifest (tracked) | `refs/workshop/MANIFEST.md` | — | Authoritative tracked metadata |
+| Wrexz subscription | `…\Mods\Workshop\3525366816.json` | `B7728FF2…0E89` | Do not edit |
+| Repo ref / workspace | gitignored copies | same | See MANIFEST |
+| Oops | missing | — | |
+| Manifest | `refs/workshop/MANIFEST.md` | — | Tracked |
 
-## TTS host evidence
+## Next action
 
-| Field | Value | Label |
-|-------|-------|-------|
-| Steam buildid | `27433356` | `observed` |
-| EXE ProductVersion | `6000.7.0f1 (ea2b73bb28cf)` | `observed` |
-| Install | `G:\SteamLibrary\steamapps\common\Tabletop Simulator` | `verified` |
-| In-game version string | *unknown* | `needs in-game test` |
-
-## Next action (~15 minutes, Dan)
-
-1. Open TTS; load `TS_Save_MtgUpdate_Dev` (or Workshop → **Save As**).
-2. Note in-game version; run smoke checklist in [docs/BASELINE_BEHAVIOR.md](docs/BASELINE_BEHAVIOR.md).
-3. Reply with pass/fail + version string.
-
-Agents: after smoke notes land, start [prompts/04-inventory.md](prompts/04-inventory.md) / [docs/M2_HANDOFF.md](docs/M2_HANDOFF.md).
+**Agents:** Start M3 per [docs/M3_HANDOFF.md](docs/M3_HANDOFF.md) (External Editor and/or extract/inject; prove no-change round trip).  
+**Dan (~15 min, when available):** In-game smoke + TTS UI version; optionally subscribe Oops for diff.

@@ -8,9 +8,7 @@ This repository holds **documentation, agent rules, and (later) extracted script
 
 See [PROJECT_STATE.md](PROJECT_STATE.md).
 
-**M1:** Immutable Wrexz snapshot is on disk under `refs/workshop/` (large JSON **gitignored**; see [refs/workshop/MANIFEST.md](refs/workshop/MANIFEST.md)). Isolated workspace instructions: [workspace/README.md](workspace/README.md). In-game smoke still needs a local TTS pass ([docs/BASELINE_BEHAVIOR.md](docs/BASELINE_BEHAVIOR.md)).
-
-**Provisional architecture:** Option A (Wrexz = behavioral/target baseline; multi-source composite) through M1; M2+ reverse-engineers strands toward C/D. Details: [docs/DECISIONS.md](docs/DECISIONS.md), [docs/ROADMAP.md](docs/ROADMAP.md), [docs/M2_HANDOFF.md](docs/M2_HANDOFF.md).
+**M2:** Static reverse engineering of Wrexz JSON is documented ([docs/ANALYSIS.md](docs/ANALYSIS.md)). Architecture gate: keep A, evolve C + D ([docs/DECISIONS.md](docs/DECISIONS.md)). Next: [docs/M3_HANDOFF.md](docs/M3_HANDOFF.md). In-game smoke still open ([docs/BASELINE_BEHAVIOR.md](docs/BASELINE_BEHAVIOR.md)). Large JSON remains **gitignored** ([refs/workshop/MANIFEST.md](refs/workshop/MANIFEST.md)).
 
 ## Quickstart (humans)
 
@@ -31,6 +29,10 @@ See [PROJECT_STATE.md](PROJECT_STATE.md).
 | [docs/REFERENCES.md](docs/REFERENCES.md) | Upstream links and related projects |
 | [docs/DECISIONS.md](docs/DECISIONS.md) | Architecture and process decisions |
 | [docs/TESTING.md](docs/TESTING.md) | How we verify (local TTS, claim labels) |
+| [docs/ANALYSIS.md](docs/ANALYSIS.md) | M2 inventory of Wrexz JSON |
+| [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | Layers + A→C/D gate |
+| [docs/DECK_IMPORT_PATH.md](docs/DECK_IMPORT_PATH.md) | Import execution traces |
+| [docs/M3_HANDOFF.md](docs/M3_HANDOFF.md) | Next: round-trip workflow |
 | [prompts/](prompts/) | Reusable agent task prompts |
 
 ## What this repo is not (yet)
