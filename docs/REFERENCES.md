@@ -1,0 +1,75 @@
+# References and evidence register
+
+Capture dates in America/Chicago unless noted. Update hashes when snapshots land in `refs/workshop/`.
+
+Claim labels: see [`../AGENTS.md`](../AGENTS.md).
+
+---
+
+## Workshop items
+
+| Role | Title | Author | ID | URL | Page size (approx) | Notes | Label |
+|------|-------|--------|----|-----|--------------------|-------|-------|
+| Upstream reference | MTG 4 player table - scripted | Oops I Baked a Pie | `2296042369` | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=2296042369) | ~2.3 MB | Posted ~2020; features Cascade/Reveal/Fetch, importer (rikrassen), Encoder credits | `verified` / `observed` |
+| Behavioral baseline | MTG EDH 4 Players | Wrexz | `3525366816` | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3525366816) | ~23 MB | Reupload of Oops + Kirby with commander precons | `verified` |
+
+### Local snapshot capture (fill during M1)
+
+| File | Captured | TTS version | SHA-256 | Path in repo | Label |
+|------|----------|-------------|---------|--------------|-------|
+| `3525366816.json` | — | — | — | `refs/workshop/3525366816.json` | `needs local files` |
+| `2296042369.json` | — | — | — | `refs/workshop/2296042369.json` | `needs local files` |
+
+Provenance narrative: [`../refs/NOTES.md`](../refs/NOTES.md).
+
+---
+
+## Official documentation
+
+| Resource | URL | Use | Label |
+|----------|-----|-----|-------|
+| TTS API | https://api.tabletopsimulator.com/ | Lua API, scripting model | `verified` |
+| External Editor API | https://api.tabletopsimulator.com/externaleditorapi/ | Ports 39998/39999; Get Scripts / Save & Play | `verified` |
+| Knowledge Base | https://kb.tabletopsimulator.com/ | Operator docs | `verified` |
+| Steam Workshop KB | https://kb.tabletopsimulator.com/custom-content/steam-workshop/ | Subscribe / upload / update | `verified` |
+| Importing Mods KB | https://kb.tabletopsimulator.com/custom-content/importing-mods/ | Saves / Mods folder layout | `verified` |
+
+---
+
+## Guides and related repositories
+
+| Resource | URL | Availability | Role | Label |
+|----------|-----|--------------|------|-------|
+| TeamDman TTS MTG guide | https://github.com/TeamDman/Guides/blob/master/MTG/TabletopSimulator.md | Public | Player how-to — **not** table source | `verified` |
+| klrmngr/mtg-edh-4player | https://github.com/klrmngr/mtg-edh-4player | Public | χ fork patterns: modular Lua, push tooling | `observed` |
+| EggsLeggs/riftbound-tcg-tts | https://github.com/EggsLeggs/riftbound-tcg-tts | Public | extract/inject patterns; notes original has no stated OSS license | `observed` |
+| Amuzet/Tabletop-Simulator-Scripts | https://github.com/Amuzet/Tabletop-Simulator-Scripts | Public | Related Magic importer scripts / history | `observed` |
+
+---
+
+## Community reports (not yet reproduced here)
+
+| Topic | Source | Label |
+|-------|--------|-------|
+| Deck importer broken on Wrexz | Workshop comments | `community report` |
+| Kirby needs update for “new security” | Workshop comments | `community report` |
+| TTS 2.0 permission prompts; Cascade/X; Scryfall popups | Oops page comments / lineage | `community report` |
+
+---
+
+## Attribution / permission status
+
+| Item | Status |
+|------|--------|
+| Oops table components & credits | Named on Workshop page; redistribution rights **unclear** |
+| Wrexz derivative + Kirby content | Derivative of Oops lineage; rights **unclear** |
+| Third-party scripts (Encoder, rikrassen importer, assets) | Per-component review required before public republish |
+| This repo’s intent | Document and develop; publish only with explicit authorization after review |
+
+See [`../NOTICE`](../NOTICE).
+
+---
+
+## Discovery record
+
+Full M0 assessment (2026-12-16): [`m0-discovery-assessment.md`](m0-discovery-assessment.md).

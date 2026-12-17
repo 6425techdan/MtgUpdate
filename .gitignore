@@ -1,0 +1,49 @@
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Editors / IDE
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+*~
+
+# Secrets and local env
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python tooling (if added later)
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Node (if added later)
+node_modules/
+npm-debug.log*
+
+# TTS / Steam local noise (do not commit caches)
+**/Mods/Images/
+**/Mods/Models/
+*.ttsbak
+*.tmp
+
+# OneDrive / Office junk
+~$*
+
+# Large local scratch outside intended trees
+/tmp/
+/scratch/
+
+# Keep intentional snapshots under refs/workshop/ when added;
+# ignore accidental duplicate downloads at repo root
+/3525366816.json
+/2296042369.json
+/TS_Save_*.json
