@@ -5,8 +5,8 @@ Record durable choices here. Mutable status stays in [../PROJECT_STATE.md](../PR
 ## D001 — Behavioral baseline is Wrexz
 
 - **Date:** 2026-12-16
-- **Decision:** Use Workshop `3525366816` (Wrexz — MTG EDH 4 Players) as the behavioral baseline.
-- **Context:** Dan selected Wrexz; it includes Kirby with commander precons. Oops `2296042369` is upstream context / diff reference, not the starting playable target.
+- **Decision:** Use Workshop `3525366816` (Wrexz — MTG EDH 4 Players) as the behavioral / **target end-state** baseline.
+- **Context:** Dan selected Wrexz; it includes Kirby with commander precons. Oops `2296042369` is upstream context / diff reference, not the starting playable target. Wrexz is **not** sole provenance — see D007.
 - **Status:** Active
 
 ## D002 — TeamDman repo is not table source
@@ -45,3 +45,10 @@ Record durable choices here. Mutable status stays in [../PROJECT_STATE.md](../PR
 - **Date:** 2026-12-16
 - **Decision:** M0 lands docs, agent rules, and prompts. No gameplay Lua, no build system, no Workshop publish.
 - **Status:** Active for M0; superseded when later milestones authorize those workstreams
+
+## D007 — Multi-source composite; reverse engineer from M2+
+
+- **Date:** 2026-12-16
+- **Decision:** Treat the playable table as a **composite lineage**, not a clean single-repo fork of one author. Wrexz is the desired product behavior; provenance spans Oops base, rikrassen importer, Kirby/precons, Encoder (Tyrant / Tipsy Hobbit), and other credited modules/assets (see [REFERENCES.md](REFERENCES.md) attribution register).
+- **Implication for M2+:** Inventory and diffs must map **which incorporated project** owns each hotspot (importer, Kirby, Encoder, room, etc.). Architecture Option C/D is about isolating those strands. Redistribution/permission for each strand stays `unknown` until verified — blocks naive republish claims ([PUBLISHING.md](PUBLISHING.md)).
+- **Status:** Active

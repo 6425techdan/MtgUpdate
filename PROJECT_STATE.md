@@ -1,12 +1,14 @@
 # Project state
 
-**Last updated:** 2026-12-16 (America/Chicago) — resume after M0 docs  
+**Last updated:** 2026-12-16 (America/Chicago) — lineage/attribution correction  
 **Current milestone:** M0 complete locally → **M1** (baseline capture)  
 **Repo:** [github.com/6425techdan/MtgUpdate](https://github.com/6425techdan/MtgUpdate)
 
 ## Status summary
 
 M0 documentation is committed in the local checkout (`AGENTS.md`, docs, prompts, `.gitignore`, real `README.md`). **Wrexz Workshop JSON is on disk** (path confirmed this session). Next work is M1: copy an immutable snapshot into `refs/workshop/`, create an isolated workspace save, and smoke-test — still **no** gameplay Lua edits and **no** Workshop publish.
+
+**Lineage note:** Wrexz is the desired end-state product, but the table is a **multi-source composite** (Oops base, rikrassen importer, Kirby/precons, credited Encoder/modules/assets). M2+ reverse-engineers that composite — Wrexz is behavioral/target baseline, not sole provenance ([docs/REFERENCES.md](docs/REFERENCES.md), [docs/DECISIONS.md](docs/DECISIONS.md) D007).
 
 ## Blocker status
 
@@ -38,7 +40,8 @@ M2 inventory + architecture gate · M3 round-trip workflow · M4 first verified 
 
 ## Architecture stance
 
-**Active:** Option **A** (Wrexz baseline).  
+**Active:** Option **A** (Wrexz = behavioral/target baseline).  
+**Composite:** Multi-source reverse engineering from M2+ (D007).  
 **Gate:** End of M2 — prefer A→C with D for broken modules; revisit B only if needed.  
 Recorded in [docs/DECISIONS.md](docs/DECISIONS.md).
 
@@ -46,9 +49,10 @@ Recorded in [docs/DECISIONS.md](docs/DECISIONS.md).
 
 - TTS 2.0 permission / networking prompts (`community report`)
 - Deck importer / Kirby / Scryfall-related breakage (`community report` on Wrexz)
-- No clear OSS license on the Oops lineage (`observed`)
+- No clear OSS license on the Oops lineage; **each incorporated project’s redistribution status `unknown`** until verified (`observed` / Dan correction)
 - Wrexz may lag Oops fixes (`observed` update stamps)
 - Large Kirby bundle → noisy diffs (`inference`) — local file ~43 MB supports this
+- Incomplete credit chain (Oops admits unnamed “other tables and mods”) — M2 inventory must expand the register
 
 ## File / hash log
 

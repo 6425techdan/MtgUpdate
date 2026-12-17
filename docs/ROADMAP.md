@@ -26,13 +26,15 @@ Living checklist. Status detail lives in [../PROJECT_STATE.md](../PROJECT_STATE.
 
 ## M2 — Reverse engineering and comparison
 
+Wrexz is the **behavioral/target** baseline, not sole provenance. M2+ reverse-engineers a **multi-source composite** (Oops + rikrassen importer + Kirby/precons + Encoder/modules + credited assets — [REFERENCES.md](REFERENCES.md), [DECISIONS.md](DECISIONS.md) D007).
+
 - [ ] Inventory Global + object scripts / GUIDs from Wrexz JSON
-- [ ] Map Encoder / importer / Kirby dependencies
+- [ ] Map components back to incorporated projects (Encoder / importer / Kirby / room / other credits)
 - [ ] Diff vs Oops snapshot (size, object counts, script hashes, features)
 - [ ] Document architecture + regression risks (`docs/ARCHITECTURE.md` when ready)
 - [ ] **Architecture gate:** confirm A→C/D or switch to B ([DECISIONS.md](DECISIONS.md))
 
-**Exit:** Written inventory + explicit architecture choice for M3+.
+**Exit:** Written inventory tying hotspots to lineage strands + explicit architecture choice for M3+.
 
 ## M3 — Repeatable development workflow
 
