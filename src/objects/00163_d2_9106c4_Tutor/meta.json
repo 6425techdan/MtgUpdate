@@ -1,0 +1,22 @@
+{
+  "id": "00163_d2_9106c4_Tutor",
+  "kind": "object",
+  "path": "ObjectStates/221/ContainedObjects/0/ContainedObjects/3",
+  "path_tokens": [
+    "ObjectStates",
+    221,
+    "ContainedObjects",
+    0,
+    "ContainedObjects",
+    3
+  ],
+  "GUID": "9106c4",
+  "Name": "Custom_Token",
+  "Nickname": "Tutor",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "4b763b4638f322a1db3a106235fd565935da111406b16bdbca471266904e0fed",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 2185,
+  "XmlUI_bytes": 0
+}

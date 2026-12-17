@@ -1,0 +1,22 @@
+{
+  "id": "00162_d2_512015_Tovoloar_Trigger",
+  "kind": "object",
+  "path": "ObjectStates/221/ContainedObjects/0/ContainedObjects/2",
+  "path_tokens": [
+    "ObjectStates",
+    221,
+    "ContainedObjects",
+    0,
+    "ContainedObjects",
+    2
+  ],
+  "GUID": "512015",
+  "Name": "Custom_Tile",
+  "Nickname": "Tovoloar Trigger",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "40ae0a90128218224c6d244d768adbf2f810d19bfa0be9583de6424b54c7e267",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 3225,
+  "XmlUI_bytes": 0
+}

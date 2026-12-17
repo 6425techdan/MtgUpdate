@@ -1,0 +1,24 @@
+{
+  "id": "00027_d3_2ceb28_Her_Seedborn_Highness_Identity_Leader_i_",
+  "kind": "object",
+  "path": "ObjectStates/36/ContainedObjects/0/ContainedObjects/4/ContainedObjects/4",
+  "path_tokens": [
+    "ObjectStates",
+    36,
+    "ContainedObjects",
+    0,
+    "ContainedObjects",
+    4,
+    "ContainedObjects",
+    4
+  ],
+  "GUID": "2ceb28",
+  "Name": "Card",
+  "Nickname": "Her Seedborn Highness\nIdentity — Leader\n[i]Uncommon[/i]",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "7223a7b4355d55560ae072402265dcc6c7f94f53bb435ad5dbb1010ae9eec7c6",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 1300,
+  "XmlUI_bytes": 0
+}

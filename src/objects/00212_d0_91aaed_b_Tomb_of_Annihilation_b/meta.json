@@ -1,0 +1,18 @@
+{
+  "id": "00212_d0_91aaed_b_Tomb_of_Annihilation_b",
+  "kind": "object",
+  "path": "ObjectStates/242",
+  "path_tokens": [
+    "ObjectStates",
+    242
+  ],
+  "GUID": "91aaed",
+  "Name": "Card",
+  "Nickname": "[b]Tomb of Annihilation[/b]",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "6b871d8eca88ed4179a1e143d8837784434723099f45af3437ad06dd29c2e298",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 5324,
+  "XmlUI_bytes": 0
+}

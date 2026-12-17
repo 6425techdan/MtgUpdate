@@ -1,0 +1,18 @@
+{
+  "id": "00199_d0_c5ea55_Sticker_Encoder",
+  "kind": "object",
+  "path": "ObjectStates/230",
+  "path_tokens": [
+    "ObjectStates",
+    230
+  ],
+  "GUID": "c5ea55",
+  "Name": "PiecePack_Arms",
+  "Nickname": "Sticker Encoder",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "e8064f12ebcf91dc6ec872e7184c98508378442c62bb5bab670398aa37a37e34",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 6720,
+  "XmlUI_bytes": 0
+}

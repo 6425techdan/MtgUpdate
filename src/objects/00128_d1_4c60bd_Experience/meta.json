@@ -1,0 +1,20 @@
+{
+  "id": "00128_d1_4c60bd_Experience",
+  "kind": "object",
+  "path": "ObjectStates/181/ContainedObjects/0",
+  "path_tokens": [
+    "ObjectStates",
+    181,
+    "ContainedObjects",
+    0
+  ],
+  "GUID": "4c60bd",
+  "Name": "Custom_Token",
+  "Nickname": "Experience",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "8516d2dd8fd7eeeb688335a9c9280323bccac964de05b69ac5a8b61b90f1d0aa",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 3723,
+  "XmlUI_bytes": 0
+}

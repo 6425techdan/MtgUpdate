@@ -1,0 +1,24 @@
+{
+  "id": "00020_d3_5b3301_The_Bio-Engineer_Identity_Assassin_i_Myt",
+  "kind": "object",
+  "path": "ObjectStates/36/ContainedObjects/0/ContainedObjects/2/ContainedObjects/2",
+  "path_tokens": [
+    "ObjectStates",
+    36,
+    "ContainedObjects",
+    0,
+    "ContainedObjects",
+    2,
+    "ContainedObjects",
+    2
+  ],
+  "GUID": "5b3301",
+  "Name": "Card",
+  "Nickname": "The Bio-Engineer\nIdentity — Assassin\n[i]Mythic[/i]",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "0aa67631826e6b2173ec32cbb4c7813a036b1c4f758ad9f9af563c935184b28b",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 1299,
+  "XmlUI_bytes": 0
+}

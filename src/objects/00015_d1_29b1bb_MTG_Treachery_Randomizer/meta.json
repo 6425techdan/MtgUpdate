@@ -1,0 +1,20 @@
+{
+  "id": "00015_d1_29b1bb_MTG_Treachery_Randomizer",
+  "kind": "object",
+  "path": "ObjectStates/36/ContainedObjects/0",
+  "path_tokens": [
+    "ObjectStates",
+    36,
+    "ContainedObjects",
+    0
+  ],
+  "GUID": "29b1bb",
+  "Name": "Custom_Model_Bag",
+  "Nickname": "| MTG Treachery Randomizer",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "abc787263342d03804d3ae37f01960067fa6e712222168c8d2bbbaa0d494cb88",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 7005,
+  "XmlUI_bytes": 0
+}

@@ -1,0 +1,22 @@
+{
+  "id": "00176_d2_d468e2_Scrambleverse",
+  "kind": "object",
+  "path": "ObjectStates/221/ContainedObjects/0/ContainedObjects/16",
+  "path_tokens": [
+    "ObjectStates",
+    221,
+    "ContainedObjects",
+    0,
+    "ContainedObjects",
+    16
+  ],
+  "GUID": "d468e2",
+  "Name": "Custom_Token",
+  "Nickname": "Scrambleverse",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "79c5992bb216dd3383d1f89515cd8db25ed429cabba805f90996a89cab667995",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 4548,
+  "XmlUI_bytes": 0
+}

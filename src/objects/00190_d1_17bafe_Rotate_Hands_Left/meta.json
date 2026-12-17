@@ -1,0 +1,20 @@
+{
+  "id": "00190_d1_17bafe_Rotate_Hands_Left",
+  "kind": "object",
+  "path": "ObjectStates/222/ContainedObjects/3",
+  "path_tokens": [
+    "ObjectStates",
+    222,
+    "ContainedObjects",
+    3
+  ],
+  "GUID": "17bafe",
+  "Name": "BlockSquare",
+  "Nickname": "Rotate Hands (Left)",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "38be2ff5f3f9df7e3651150729402c91ec66a4087029520de8ef7e355f43bb8a",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 3806,
+  "XmlUI_bytes": 0
+}

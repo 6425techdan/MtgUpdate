@@ -1,0 +1,22 @@
+{
+  "id": "00183_d2_d1d8be_Card_Size_Multiplier",
+  "kind": "object",
+  "path": "ObjectStates/221/ContainedObjects/0/ContainedObjects/23",
+  "path_tokens": [
+    "ObjectStates",
+    221,
+    "ContainedObjects",
+    0,
+    "ContainedObjects",
+    23
+  ],
+  "GUID": "d1d8be",
+  "Name": "PiecePack_Suns",
+  "Nickname": "Card Size Multiplier",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "4d49dd4c1413a5a8c1ba462d582210ef39789e633caf02d9fa33df078fc1e9e6",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 995,
+  "XmlUI_bytes": 0
+}

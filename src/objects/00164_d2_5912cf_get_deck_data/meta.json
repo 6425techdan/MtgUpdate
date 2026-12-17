@@ -1,0 +1,22 @@
+{
+  "id": "00164_d2_5912cf_get_deck_data",
+  "kind": "object",
+  "path": "ObjectStates/221/ContainedObjects/0/ContainedObjects/4",
+  "path_tokens": [
+    "ObjectStates",
+    221,
+    "ContainedObjects",
+    0,
+    "ContainedObjects",
+    4
+  ],
+  "GUID": "5912cf",
+  "Name": "Custom_Token",
+  "Nickname": "get deck data",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "7dacc73cc06f5136ef90bc7d5dda310a54ff1997145065252c019b4b171b84ef",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 12144,
+  "XmlUI_bytes": 0
+}

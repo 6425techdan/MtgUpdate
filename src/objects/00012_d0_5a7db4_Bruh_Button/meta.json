@@ -1,0 +1,18 @@
+{
+  "id": "00012_d0_5a7db4_Bruh_Button",
+  "kind": "object",
+  "path": "ObjectStates/31",
+  "path_tokens": [
+    "ObjectStates",
+    31
+  ],
+  "GUID": "5a7db4",
+  "Name": "Custom_Assetbundle",
+  "Nickname": "Bruh Button",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "18796e4976b6cc4a37a54f8566680553ae4a6024712adadad396d104a1ed098c",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 2207,
+  "XmlUI_bytes": 0
+}

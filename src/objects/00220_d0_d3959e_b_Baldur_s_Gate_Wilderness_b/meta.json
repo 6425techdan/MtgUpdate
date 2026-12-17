@@ -1,0 +1,18 @@
+{
+  "id": "00220_d0_d3959e_b_Baldur_s_Gate_Wilderness_b",
+  "kind": "object",
+  "path": "ObjectStates/246",
+  "path_tokens": [
+    "ObjectStates",
+    246
+  ],
+  "GUID": "d3959e",
+  "Name": "Card",
+  "Nickname": "[b]Baldur's Gate Wilderness[/b]",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "61746817989a8f9e725b6dede42fbc13c3cbb291e184c198f042e8f920c50e06",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 9796,
+  "XmlUI_bytes": 0
+}

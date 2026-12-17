@@ -1,0 +1,18 @@
+{
+  "id": "00113_d0_def0af_πCounter",
+  "kind": "object",
+  "path": "ObjectStates/166",
+  "path_tokens": [
+    "ObjectStates",
+    166
+  ],
+  "GUID": "def0af",
+  "Name": "PiecePack_Arms",
+  "Nickname": "πCounter",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "6a9e7638f2ff83a76e4dbba5a5503adaaa0133dfc88a349452b74a4effb8abd6",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 3678,
+  "XmlUI_bytes": 0
+}

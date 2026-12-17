@@ -1,0 +1,18 @@
+{
+  "id": "00120_d0_d9bd81_Notecard",
+  "kind": "object",
+  "path": "ObjectStates/173",
+  "path_tokens": [
+    "ObjectStates",
+    173
+  ],
+  "GUID": "d9bd81",
+  "Name": "Custom_Token",
+  "Nickname": "Notecard",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "126f4085cbf65d672baa68bd6d6140eb15a8fa604b5d3a232e0019306cadf25f",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 384,
+  "XmlUI_bytes": 0
+}

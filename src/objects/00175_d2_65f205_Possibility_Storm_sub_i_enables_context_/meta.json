@@ -1,0 +1,22 @@
+{
+  "id": "00175_d2_65f205_Possibility_Storm_sub_i_enables_context_",
+  "kind": "object",
+  "path": "ObjectStates/221/ContainedObjects/0/ContainedObjects/15",
+  "path_tokens": [
+    "ObjectStates",
+    221,
+    "ContainedObjects",
+    0,
+    "ContainedObjects",
+    15
+  ],
+  "GUID": "65f205",
+  "Name": "Custom_Token",
+  "Nickname": "Possibility Storm\r\n[sub][i]enables context menu option on cards at the table[/i][/sub]",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "b58d9e63c20dc20191c4d0507fca1a9c8574e649a3298348fff2e48efe473ae9",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 4663,
+  "XmlUI_bytes": 0
+}

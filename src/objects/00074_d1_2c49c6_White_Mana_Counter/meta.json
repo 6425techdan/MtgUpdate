@@ -1,0 +1,20 @@
+{
+  "id": "00074_d1_2c49c6_White_Mana_Counter",
+  "kind": "object",
+  "path": "ObjectStates/107/ContainedObjects/0",
+  "path_tokens": [
+    "ObjectStates",
+    107,
+    "ContainedObjects",
+    0
+  ],
+  "GUID": "2c49c6",
+  "Name": "Custom_Model",
+  "Nickname": "White Mana Counter",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "91faca044e02992f8c8ff5332e0f0edf4aeccdd29049aec56bd624077b6c00d3",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 3720,
+  "XmlUI_bytes": 0
+}

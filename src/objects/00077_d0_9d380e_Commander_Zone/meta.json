@@ -1,0 +1,18 @@
+{
+  "id": "00077_d0_9d380e_Commander_Zone",
+  "kind": "object",
+  "path": "ObjectStates/126",
+  "path_tokens": [
+    "ObjectStates",
+    126
+  ],
+  "GUID": "9d380e",
+  "Name": "Custom_Model",
+  "Nickname": "Commander Zone",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "98c49eefc1e4c128a1e2d6697aa74793e5bf998be88ce3007f521fc657a98ccf",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 2156,
+  "XmlUI_bytes": 0
+}

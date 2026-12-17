@@ -1,0 +1,18 @@
+{
+  "id": "00228_d0_80c03d_00B4FF_MTG_Importer_-_EF8B06_DX_-",
+  "kind": "object",
+  "path": "ObjectStates/252",
+  "path_tokens": [
+    "ObjectStates",
+    252
+  ],
+  "GUID": "80c03d",
+  "Name": "PiecePack_Suns",
+  "Nickname": "[00B4FF]MTG Importer[-] [EF8B06]DX[-]",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "3d55f5340fe512f7d92367e3e2778727a1d8a8eaf07c4929af5dc9bf9ca2d0f7",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 51649,
+  "XmlUI_bytes": 0
+}

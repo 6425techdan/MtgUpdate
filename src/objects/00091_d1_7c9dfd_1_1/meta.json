@@ -1,0 +1,20 @@
+{
+  "id": "00091_d1_7c9dfd_1_1",
+  "kind": "object",
+  "path": "ObjectStates/141/ContainedObjects/0",
+  "path_tokens": [
+    "ObjectStates",
+    141,
+    "ContainedObjects",
+    0
+  ],
+  "GUID": "7c9dfd",
+  "Name": "Custom_Token",
+  "Nickname": "+1/+1",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "dcf3076eb302f7be4c2dab6b06a614f5458125df8e50f577ad15b5a85a17f82e",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 6548,
+  "XmlUI_bytes": 0
+}

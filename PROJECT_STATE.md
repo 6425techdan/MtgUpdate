@@ -1,62 +1,54 @@
 # Project state
 
-**Last updated:** 2026-12-16 (America/Chicago) — M2 reverse engineering  
-**Current milestone:** **M2** complete (static) → **M3** workflow next; in-game smoke still open for Dan  
+**Last updated:** 2026-12-16 (America/Chicago) — M3 round-trip tooling  
+**Current milestone:** **M3** complete → **M4** first verified fix  
 **Repo:** [github.com/6425techdan/MtgUpdate](https://github.com/6425techdan/MtgUpdate)
 
 ## Status summary
 
-M2 inventoried local gitignored Wrexz JSON: Global/object scripts, URLs, Kirby bag, plural importers. Docs: [docs/ANALYSIS.md](docs/ANALYSIS.md), [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md), [docs/DECK_IMPORT_PATH.md](docs/DECK_IMPORT_PATH.md). Architecture gate: **A baseline → C isolation + D hotfixes** ([docs/DECISIONS.md](docs/DECISIONS.md) D004/D008). Oops compare **blocked** (no `2296042369.json`). No subscription file edits; no in-game tests claimed.
+M3 extract/inject tooling proves **no-change round trip**: `scripts_equal` + `parsed_trees_equal` (`verified`). Raw file SHA differs benignly (JSON formatting). Editable sources live under `src/`. Subscription Workshop file untouched. Next: M4 defect fix with evidence ([docs/M4_HANDOFF.md](docs/M4_HANDOFF.md)).
 
-**Lineage note:** Multi-source composite (D007). Kirby in-file nickname is **Commander Kriby** (`8b870b`).
+**Lineage:** Multi-source composite (D007). Architecture: A → C + D (D004/D008).
 
 ## Blocker status
 
 | Need | Detail |
 |------|--------|
-| Wrexz JSON | Present under `refs/workshop/` (gitignored) |
-| Oops JSON | Missing — blocks formal Oops↔Wrexz diff |
-| In-game smoke | Still `needs in-game test` |
-| M3 tooling | Not started — see [docs/M3_HANDOFF.md](docs/M3_HANDOFF.md) |
+| Round-trip tooling | **Done** — see [docs/ROUNDTRIP_EVIDENCE.md](docs/ROUNDTRIP_EVIDENCE.md) |
+| In-game smoke / which importer fails | Still `needs in-game test` (blocks choosing M4 target) |
+| Oops JSON | Still missing (optional for B) |
 
-## Milestone checklist (living)
+## Milestone checklist
 
-### M0 — Docs foundation
-- [x] Complete (on `origin/main`)
+### M0–M2
+- [x] Docs, baseline snapshot, static inventory, A→C/D gate
 
-### M1 — Functional baseline
-- [x] Snapshot + MANIFEST + workspace copies
-- [x] `docs/BASELINE_BEHAVIOR.md` drafted
-- [ ] In-game smoke (`needs in-game test`)
-- [ ] Optional Oops capture
+### M3 — Repeatable workflow
+- [x] `src/` layout (global + 246 scripted object nodes)
+- [x] `tools/tts_roundtrip.py` extract / inject / verify
+- [x] No-change round trip proven (parsed tree + script hashes)
+- [x] [docs/DEVELOPMENT_WORKFLOW.md](docs/DEVELOPMENT_WORKFLOW.md) + recovery notes
+- [x] M4 handoff
 
-### M2 — Reverse engineering
-- [x] Inventory Global + object scripts / GUIDs / URLs
-- [x] Map strands (Kirby, rikrassen, Amuzet, DX, Encoder, Tyrant, morph, …)
-- [x] Document architecture + import paths
-- [x] Architecture gate writeup (A→C with D; B deferred)
-- [x] Oops diff blocked & documented
-- [x] M3 handoff written
-
-### Later
-M3 round-trip workflow · M4 first verified fix · …
+### M4 — Stabilization (next)
+- [ ] Reproduce one defect in TTS
+- [ ] Fix owning `src/` files; inject + verify; in-game confirm
+- [ ] Regression note
 
 ## Architecture stance
 
-**Runtime baseline:** Option **A** (Wrexz).  
-**Evolution:** Option **C** (layer isolation) + Option **D** (per-GUID hotspot fixes).  
-**Option B:** Deferred until Oops JSON exists.
+**A** runtime baseline · **C** isolate strands · **D** per-GUID fixes · **B** deferred
 
 ## File / hash log
 
-| Artifact | Path | SHA-256 | Notes |
-|----------|------|---------|-------|
-| Wrexz subscription | `…\Mods\Workshop\3525366816.json` | `B7728FF2…0E89` | Do not edit |
-| Repo ref / workspace | gitignored copies | same | See MANIFEST |
-| Oops | missing | — | |
-| Manifest | `refs/workshop/MANIFEST.md` | — | Tracked |
+| Artifact | SHA-256 / note |
+|----------|----------------|
+| Wrexz ref + subscription | `B7728FF2405ADF8C9C54400D3868ABD94190B9FEBABFDAFDBD473D1DE3890E89` (match) |
+| Round-trip | PASS — [docs/ROUNDTRIP_EVIDENCE.md](docs/ROUNDTRIP_EVIDENCE.md) |
+| `src/` | ~1.8 MB extracted scripts (tracked) |
+| Large JSON | gitignored |
 
 ## Next action
 
-**Agents:** Start M3 per [docs/M3_HANDOFF.md](docs/M3_HANDOFF.md) (External Editor and/or extract/inject; prove no-change round trip).  
-**Dan (~15 min, when available):** In-game smoke + TTS UI version; optionally subscribe Oops for diff.
+**Dan:** In-game smoke — note which importer/object fails (rikrassen vs Amuzet vs DX) + TTS UI version.  
+**Agents:** After repro, M4 per [docs/M4_HANDOFF.md](docs/M4_HANDOFF.md).

@@ -1,0 +1,20 @@
+{
+  "id": "00225_d1_25dbaf_00B4FF_MTG_Deck_Loader_-_EF8B06_DX_-",
+  "kind": "object",
+  "path": "ObjectStates/250/ContainedObjects/0",
+  "path_tokens": [
+    "ObjectStates",
+    250,
+    "ContainedObjects",
+    0
+  ],
+  "GUID": "25dbaf",
+  "Name": "Custom_Token",
+  "Nickname": "[00B4FF]MTG Deck Loader[-] [EF8B06]DX[-]",
+  "has_LuaScript": true,
+  "has_XmlUI": true,
+  "LuaScript_sha256": "69f0c5f5ec4b25639d1d8ca059faac692e4102c052d36506fa8005149b797c22",
+  "XmlUI_sha256": "4a07590acac6624b33d462ee7148f45b6bcd2f9c892da780077b7abc2e863bad",
+  "LuaScript_bytes": 60208,
+  "XmlUI_bytes": 1856
+}

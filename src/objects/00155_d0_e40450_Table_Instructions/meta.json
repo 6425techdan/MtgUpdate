@@ -1,0 +1,18 @@
+{
+  "id": "00155_d0_e40450_Table_Instructions",
+  "kind": "object",
+  "path": "ObjectStates/216",
+  "path_tokens": [
+    "ObjectStates",
+    216
+  ],
+  "GUID": "e40450",
+  "Name": "Custom_Tile",
+  "Nickname": "Table Instructions",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "fb4ed05813922bf9812ed43296a1acaad375ca51d3bf7bf55dd9c3ed064b177d",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 2344,
+  "XmlUI_bytes": 0
+}

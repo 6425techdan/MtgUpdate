@@ -1,0 +1,18 @@
+{
+  "id": "00115_d0_7071ce_b_Drop-On-Card_Counter_b",
+  "kind": "object",
+  "path": "ObjectStates/168",
+  "path_tokens": [
+    "ObjectStates",
+    168
+  ],
+  "GUID": "7071ce",
+  "Name": "Custom_Token",
+  "Nickname": "[b]Drop-On-Card Counter[/b]",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "9d5d5238ac45bf31576ebd93d24e7aad3a679cc3465b07b976853fbc144ef840",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 1388,
+  "XmlUI_bytes": 0
+}

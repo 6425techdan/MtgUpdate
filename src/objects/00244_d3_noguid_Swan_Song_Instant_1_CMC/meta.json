@@ -1,0 +1,24 @@
+{
+  "id": "00244_d3_noguid_Swan_Song_Instant_1_CMC",
+  "kind": "object",
+  "path": "ObjectStates/253/ContainedObjects/152/ContainedObjects/0/ContainedObjects/65",
+  "path_tokens": [
+    "ObjectStates",
+    253,
+    "ContainedObjects",
+    152,
+    "ContainedObjects",
+    0,
+    "ContainedObjects",
+    65
+  ],
+  "GUID": null,
+  "Name": "Card",
+  "Nickname": "Swan Song\nInstant\n1 CMC",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "b75fc586fd1b49fd15a71f2e4bdcbaa4d7a2f3602a785537d765846e554ca67a",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 3177,
+  "XmlUI_bytes": 0
+}

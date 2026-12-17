@@ -1,0 +1,18 @@
+{
+  "id": "00009_d0_4bfa09_Commander_Damage",
+  "kind": "object",
+  "path": "ObjectStates/28",
+  "path_tokens": [
+    "ObjectStates",
+    28
+  ],
+  "GUID": "4bfa09",
+  "Name": "Custom_Token",
+  "Nickname": "Commander Damage",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "40c7263a32b36452f1bc85c58a693db4a706e5b1aa45ecba0c5a812f9f0c2b0d",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 3793,
+  "XmlUI_bytes": 0
+}

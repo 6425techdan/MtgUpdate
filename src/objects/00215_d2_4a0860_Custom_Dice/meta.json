@@ -1,0 +1,22 @@
+{
+  "id": "00215_d2_4a0860_Custom_Dice",
+  "kind": "object",
+  "path": "ObjectStates/244/ContainedObjects/0/ContainedObjects/0",
+  "path_tokens": [
+    "ObjectStates",
+    244,
+    "ContainedObjects",
+    0,
+    "ContainedObjects",
+    0
+  ],
+  "GUID": "4a0860",
+  "Name": "Custom_Dice",
+  "Nickname": "",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "6d8a0e30a491103a5cef94d699de8ac3dde8c716b50917c8e80282fab437eb88",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 1153,
+  "XmlUI_bytes": 0
+}

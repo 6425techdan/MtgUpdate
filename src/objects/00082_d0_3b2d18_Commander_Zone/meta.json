@@ -1,0 +1,18 @@
+{
+  "id": "00082_d0_3b2d18_Commander_Zone",
+  "kind": "object",
+  "path": "ObjectStates/131",
+  "path_tokens": [
+    "ObjectStates",
+    131
+  ],
+  "GUID": "3b2d18",
+  "Name": "Custom_Model",
+  "Nickname": "Commander Zone",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "98c49eefc1e4c128a1e2d6697aa74793e5bf998be88ce3007f521fc657a98ccf",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 2156,
+  "XmlUI_bytes": 0
+}

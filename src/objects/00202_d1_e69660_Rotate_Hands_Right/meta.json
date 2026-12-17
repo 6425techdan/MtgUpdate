@@ -1,0 +1,20 @@
+{
+  "id": "00202_d1_e69660_Rotate_Hands_Right",
+  "kind": "object",
+  "path": "ObjectStates/231/ContainedObjects/2",
+  "path_tokens": [
+    "ObjectStates",
+    231,
+    "ContainedObjects",
+    2
+  ],
+  "GUID": "e69660",
+  "Name": "BlockSquare",
+  "Nickname": "Rotate Hands (Right)",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "ececa1fde02ccf05ebc0143a81550a4c056fd609640a9f091d4aa81fbb5f451e",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 3835,
+  "XmlUI_bytes": 0
+}

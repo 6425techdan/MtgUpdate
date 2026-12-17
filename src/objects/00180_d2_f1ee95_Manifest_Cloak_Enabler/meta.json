@@ -1,0 +1,22 @@
+{
+  "id": "00180_d2_f1ee95_Manifest_Cloak_Enabler",
+  "kind": "object",
+  "path": "ObjectStates/221/ContainedObjects/0/ContainedObjects/20",
+  "path_tokens": [
+    "ObjectStates",
+    221,
+    "ContainedObjects",
+    0,
+    "ContainedObjects",
+    20
+  ],
+  "GUID": "f1ee95",
+  "Name": "Custom_Token",
+  "Nickname": "Manifest/Cloak Enabler",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "80427209bb0223594436f1352851fdd0420bd0aa8372d3e5ebb7fcd93dc50796",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 4095,
+  "XmlUI_bytes": 0
+}

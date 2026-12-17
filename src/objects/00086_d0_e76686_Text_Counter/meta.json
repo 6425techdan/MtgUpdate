@@ -1,0 +1,18 @@
+{
+  "id": "00086_d0_e76686_Text_Counter",
+  "kind": "object",
+  "path": "ObjectStates/136",
+  "path_tokens": [
+    "ObjectStates",
+    136
+  ],
+  "GUID": "e76686",
+  "Name": "Custom_Token",
+  "Nickname": "Text + Counter",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "1c32e3d5483890b5cd5cf3f7f2ffaaf89896c8b3f869ffe26bbd4073cfe296e8",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 650,
+  "XmlUI_bytes": 0
+}

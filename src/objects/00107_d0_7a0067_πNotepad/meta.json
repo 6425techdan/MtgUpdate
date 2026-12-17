@@ -1,0 +1,18 @@
+{
+  "id": "00107_d0_7a0067_πNotepad",
+  "kind": "object",
+  "path": "ObjectStates/159",
+  "path_tokens": [
+    "ObjectStates",
+    159
+  ],
+  "GUID": "7a0067",
+  "Name": "PiecePack_Arms",
+  "Nickname": "πNotepad",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "e57146aa35c1a0d4fc6157e6e765934d89dc3087da64decff4c0e59e55193782",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 8948,
+  "XmlUI_bytes": 0
+}

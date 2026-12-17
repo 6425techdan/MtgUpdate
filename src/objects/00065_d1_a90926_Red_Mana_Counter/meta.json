@@ -1,0 +1,20 @@
+{
+  "id": "00065_d1_a90926_Red_Mana_Counter",
+  "kind": "object",
+  "path": "ObjectStates/99/ContainedObjects/0",
+  "path_tokens": [
+    "ObjectStates",
+    99,
+    "ContainedObjects",
+    0
+  ],
+  "GUID": "a90926",
+  "Name": "Custom_Model",
+  "Nickname": "Red Mana Counter",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "78b3fa814b381361db965b6ffce21b46cbd484615e4cab7ea0af4ca69f452678",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 3747,
+  "XmlUI_bytes": 0
+}

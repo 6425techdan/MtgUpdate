@@ -1,0 +1,22 @@
+{
+  "id": "00216_d2_2f4321_Human-Time_Lord_Meta-Crisis_Phenomenon_0",
+  "kind": "object",
+  "path": "ObjectStates/244/ContainedObjects/3/ContainedObjects/3",
+  "path_tokens": [
+    "ObjectStates",
+    244,
+    "ContainedObjects",
+    3,
+    "ContainedObjects",
+    3
+  ],
+  "GUID": "2f4321",
+  "Name": "Card",
+  "Nickname": "Human-Time Lord Meta-Crisis\nPhenomenon 0CMC",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "0b75c01ae7628fc3d34698924dd749bd4098b0ac2acf3484693b5d471d53cf39",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 3111,
+  "XmlUI_bytes": 0
+}

@@ -1,0 +1,22 @@
+{
+  "id": "00160_d2_997547_CardCustom",
+  "kind": "object",
+  "path": "ObjectStates/221/ContainedObjects/0/ContainedObjects/0",
+  "path_tokens": [
+    "ObjectStates",
+    221,
+    "ContainedObjects",
+    0,
+    "ContainedObjects",
+    0
+  ],
+  "GUID": "997547",
+  "Name": "CardCustom",
+  "Nickname": "",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "75db3f48ad9cb804476c795f17c44e47f8834000b89790ce7dae4f230a868400",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 2598,
+  "XmlUI_bytes": 0
+}

@@ -1,0 +1,24 @@
+{
+  "id": "00017_d3_c224ba_The_Grenadier_Identity_Traitor_i_Uncommo",
+  "kind": "object",
+  "path": "ObjectStates/36/ContainedObjects/0/ContainedObjects/1/ContainedObjects/4",
+  "path_tokens": [
+    "ObjectStates",
+    36,
+    "ContainedObjects",
+    0,
+    "ContainedObjects",
+    1,
+    "ContainedObjects",
+    4
+  ],
+  "GUID": "c224ba",
+  "Name": "Card",
+  "Nickname": "The Grenadier\nIdentity — Traitor\n[i]Uncommon[/i]",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "54e24cb89af0ffd64e99cb70051e380a2bc6638343ee9a06d1e1f47031bd3a5b",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 2859,
+  "XmlUI_bytes": 0
+}

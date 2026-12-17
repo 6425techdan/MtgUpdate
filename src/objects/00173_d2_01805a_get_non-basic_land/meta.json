@@ -1,0 +1,22 @@
+{
+  "id": "00173_d2_01805a_get_non-basic_land",
+  "kind": "object",
+  "path": "ObjectStates/221/ContainedObjects/0/ContainedObjects/13",
+  "path_tokens": [
+    "ObjectStates",
+    221,
+    "ContainedObjects",
+    0,
+    "ContainedObjects",
+    13
+  ],
+  "GUID": "01805a",
+  "Name": "Custom_Token",
+  "Nickname": "get non-basic land",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "6a3e64aa226c90e4a5948f743f6eaab4b996ad05efcb9dc2e183dbfd82c60264",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 1844,
+  "XmlUI_bytes": 0
+}

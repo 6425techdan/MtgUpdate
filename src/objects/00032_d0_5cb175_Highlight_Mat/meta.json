@@ -1,0 +1,18 @@
+{
+  "id": "00032_d0_5cb175_Highlight_Mat",
+  "kind": "object",
+  "path": "ObjectStates/42",
+  "path_tokens": [
+    "ObjectStates",
+    42
+  ],
+  "GUID": "5cb175",
+  "Name": "Custom_Token",
+  "Nickname": "Highlight Mat",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "5b394cf148582fbb135e3b36de562c45c263b8744b53d4d21736d777e61aa0cd",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 478,
+  "XmlUI_bytes": 0
+}

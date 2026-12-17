@@ -8,7 +8,7 @@ This repository holds **documentation, agent rules, and (later) extracted script
 
 See [PROJECT_STATE.md](PROJECT_STATE.md).
 
-**M2:** Static reverse engineering of Wrexz JSON is documented ([docs/ANALYSIS.md](docs/ANALYSIS.md)). Architecture gate: keep A, evolve C + D ([docs/DECISIONS.md](docs/DECISIONS.md)). Next: [docs/M3_HANDOFF.md](docs/M3_HANDOFF.md). In-game smoke still open ([docs/BASELINE_BEHAVIOR.md](docs/BASELINE_BEHAVIOR.md)). Large JSON remains **gitignored** ([refs/workshop/MANIFEST.md](refs/workshop/MANIFEST.md)).
+**M3:** Extract/inject round trip proven (`tools/tts_roundtrip.py`, sources in `src/`). See [docs/DEVELOPMENT_WORKFLOW.md](docs/DEVELOPMENT_WORKFLOW.md). Next: [docs/M4_HANDOFF.md](docs/M4_HANDOFF.md). In-game smoke still open. Large JSON remains **gitignored**.
 
 ## Quickstart (humans)
 
@@ -32,7 +32,8 @@ See [PROJECT_STATE.md](PROJECT_STATE.md).
 | [docs/ANALYSIS.md](docs/ANALYSIS.md) | M2 inventory of Wrexz JSON |
 | [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | Layers + A→C/D gate |
 | [docs/DECK_IMPORT_PATH.md](docs/DECK_IMPORT_PATH.md) | Import execution traces |
-| [docs/M3_HANDOFF.md](docs/M3_HANDOFF.md) | Next: round-trip workflow |
+| [docs/DEVELOPMENT_WORKFLOW.md](docs/DEVELOPMENT_WORKFLOW.md) | Extract / edit / inject |
+| [docs/M4_HANDOFF.md](docs/M4_HANDOFF.md) | Next: first verified fix |
 | [prompts/](prompts/) | Reusable agent task prompts |
 
 ## What this repo is not (yet)

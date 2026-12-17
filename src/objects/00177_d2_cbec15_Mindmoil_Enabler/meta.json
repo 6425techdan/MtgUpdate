@@ -1,0 +1,22 @@
+{
+  "id": "00177_d2_cbec15_Mindmoil_Enabler",
+  "kind": "object",
+  "path": "ObjectStates/221/ContainedObjects/0/ContainedObjects/17",
+  "path_tokens": [
+    "ObjectStates",
+    221,
+    "ContainedObjects",
+    0,
+    "ContainedObjects",
+    17
+  ],
+  "GUID": "cbec15",
+  "Name": "Custom_Token",
+  "Nickname": "Mindmoil Enabler",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "8f70a1bb477181abc3727b96e3204c1a06b2d7042a1723a4020c5411c5f00298",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 5438,
+  "XmlUI_bytes": 0
+}

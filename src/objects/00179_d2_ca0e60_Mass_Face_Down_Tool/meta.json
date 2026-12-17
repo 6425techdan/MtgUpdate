@@ -1,0 +1,22 @@
+{
+  "id": "00179_d2_ca0e60_Mass_Face_Down_Tool",
+  "kind": "object",
+  "path": "ObjectStates/221/ContainedObjects/0/ContainedObjects/19",
+  "path_tokens": [
+    "ObjectStates",
+    221,
+    "ContainedObjects",
+    0,
+    "ContainedObjects",
+    19
+  ],
+  "GUID": "ca0e60",
+  "Name": "Custom_Token",
+  "Nickname": "Mass Face Down Tool",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "af6f309e0864c3dd4ffd05463847a407533c98cbd9a5635231734e7ced3fa501",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 5046,
+  "XmlUI_bytes": 0
+}

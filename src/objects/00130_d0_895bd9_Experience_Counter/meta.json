@@ -1,0 +1,18 @@
+{
+  "id": "00130_d0_895bd9_Experience_Counter",
+  "kind": "object",
+  "path": "ObjectStates/183",
+  "path_tokens": [
+    "ObjectStates",
+    183
+  ],
+  "GUID": "895bd9",
+  "Name": "Custom_Token",
+  "Nickname": "Experience Counter",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "41ad7ffcfaeef722aea9747ef08469e3b7bda4c9f4e6f702d46d23eda55dfc82",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 748,
+  "XmlUI_bytes": 0
+}

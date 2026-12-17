@@ -1,0 +1,18 @@
+{
+  "id": "00222_d0_e83081_854FD9_Card_Importer_49D54F_4_5",
+  "kind": "object",
+  "path": "ObjectStates/248",
+  "path_tokens": [
+    "ObjectStates",
+    248
+  ],
+  "GUID": "e83081",
+  "Name": "Custom_Model",
+  "Nickname": "[854FD9]Card Importer [49D54F]4.5",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "ae1ee0ffe159e37e2fbf9f33178dcbd82c2b2b4280e535980e14ea20632024c0",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 62611,
+  "XmlUI_bytes": 0
+}

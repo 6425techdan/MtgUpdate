@@ -1,0 +1,18 @@
+{
+  "id": "00053_d0_389c4d_White_Mana_Counter",
+  "kind": "object",
+  "path": "ObjectStates/77",
+  "path_tokens": [
+    "ObjectStates",
+    77
+  ],
+  "GUID": "389c4d",
+  "Name": "Custom_Model_Infinite_Bag",
+  "Nickname": "White Mana Counter",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "8ff53c007c6c232a4858d7c94c326596d4784538b6c2a15ec73d4a03d5595863",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 3634,
+  "XmlUI_bytes": 0
+}

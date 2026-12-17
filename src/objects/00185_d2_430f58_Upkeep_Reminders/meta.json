@@ -1,0 +1,22 @@
+{
+  "id": "00185_d2_430f58_Upkeep_Reminders",
+  "kind": "object",
+  "path": "ObjectStates/221/ContainedObjects/0/ContainedObjects/25",
+  "path_tokens": [
+    "ObjectStates",
+    221,
+    "ContainedObjects",
+    0,
+    "ContainedObjects",
+    25
+  ],
+  "GUID": "430f58",
+  "Name": "PiecePack_Suns",
+  "Nickname": "Upkeep Reminders",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "7314f69af57de4437cd84c00849aad9a43f9f33efaa8ccc84b74720e08a0c4c4",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 4243,
+  "XmlUI_bytes": 0
+}

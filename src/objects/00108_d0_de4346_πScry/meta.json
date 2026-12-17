@@ -1,0 +1,18 @@
+{
+  "id": "00108_d0_de4346_πScry",
+  "kind": "object",
+  "path": "ObjectStates/160",
+  "path_tokens": [
+    "ObjectStates",
+    160
+  ],
+  "GUID": "de4346",
+  "Name": "PiecePack_Arms",
+  "Nickname": "πScry",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "bf5ffdea7666ac7168e901c0d864738ab2cb5c285e42f09a8bf796cbcc1069da",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 9951,
+  "XmlUI_bytes": 0
+}

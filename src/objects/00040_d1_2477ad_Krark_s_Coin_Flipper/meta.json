@@ -1,0 +1,20 @@
+{
+  "id": "00040_d1_2477ad_Krark_s_Coin_Flipper",
+  "kind": "object",
+  "path": "ObjectStates/70/ContainedObjects/0",
+  "path_tokens": [
+    "ObjectStates",
+    70,
+    "ContainedObjects",
+    0
+  ],
+  "GUID": "2477ad",
+  "Name": "Custom_Tile",
+  "Nickname": "Krark's Coin Flipper",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "3ed1b2bd483d3b71dc84d95eb45de139e8be84bd4c825431775c7c4490a06989",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 4547,
+  "XmlUI_bytes": 0
+}

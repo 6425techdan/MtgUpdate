@@ -1,0 +1,20 @@
+{
+  "id": "00098_d1_c9128a_Counter",
+  "kind": "object",
+  "path": "ObjectStates/148/ContainedObjects/0",
+  "path_tokens": [
+    "ObjectStates",
+    148,
+    "ContainedObjects",
+    0
+  ],
+  "GUID": "c9128a",
+  "Name": "Custom_Token",
+  "Nickname": "Counter",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "bf982977b7c52e6e672b255df64633a6ec3d798f6e170c9ce4d376e78b5a87e4",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 4859,
+  "XmlUI_bytes": 0
+}

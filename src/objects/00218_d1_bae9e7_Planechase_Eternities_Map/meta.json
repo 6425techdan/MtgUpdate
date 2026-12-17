@@ -1,0 +1,20 @@
+{
+  "id": "00218_d1_bae9e7_Planechase_Eternities_Map",
+  "kind": "object",
+  "path": "ObjectStates/244/ContainedObjects/6",
+  "path_tokens": [
+    "ObjectStates",
+    244,
+    "ContainedObjects",
+    6
+  ],
+  "GUID": "bae9e7",
+  "Name": "Custom_Tile",
+  "Nickname": "Planechase Eternities Map",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "dcfb7dca18a2013e3a22336a26d7c0b99d39c6a3613043561ee1718171aef312",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 18407,
+  "XmlUI_bytes": 0
+}

@@ -1,0 +1,20 @@
+{
+  "id": "00191_d1_b7e70c_hand_rotator",
+  "kind": "object",
+  "path": "ObjectStates/222/ContainedObjects/4",
+  "path_tokens": [
+    "ObjectStates",
+    222,
+    "ContainedObjects",
+    4
+  ],
+  "GUID": "b7e70c",
+  "Name": "Custom_Token",
+  "Nickname": "hand rotator",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "688ef3107ddfe195c26ad52ea0f087c719bbbf507ce00e1c093f52c2a871804d",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 3438,
+  "XmlUI_bytes": 0
+}

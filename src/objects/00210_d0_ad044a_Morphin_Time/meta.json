@@ -1,0 +1,18 @@
+{
+  "id": "00210_d0_ad044a_Morphin_Time",
+  "kind": "object",
+  "path": "ObjectStates/238",
+  "path_tokens": [
+    "ObjectStates",
+    238
+  ],
+  "GUID": "ad044a",
+  "Name": "PiecePack_Moons",
+  "Nickname": "Morphin' Time",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "4730f501943b2b21826eade7b10dca825e7b56e0addb39fc0ab2e28370bcbbef",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 16254,
+  "XmlUI_bytes": 0
+}

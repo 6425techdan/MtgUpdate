@@ -1,0 +1,18 @@
+{
+  "id": "00205_d0_d9fcbc_b_The_Ring_b",
+  "kind": "object",
+  "path": "ObjectStates/233",
+  "path_tokens": [
+    "ObjectStates",
+    233
+  ],
+  "GUID": "d9fcbc",
+  "Name": "Card",
+  "Nickname": "[b]The Ring[/b]",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "15866feaacb0fd85ecc538d2c97564955494030217f6ceda57ce5fa5a75d0bd3",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 2699,
+  "XmlUI_bytes": 0
+}

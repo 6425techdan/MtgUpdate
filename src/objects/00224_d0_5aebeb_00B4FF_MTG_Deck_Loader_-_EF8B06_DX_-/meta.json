@@ -1,0 +1,18 @@
+{
+  "id": "00224_d0_5aebeb_00B4FF_MTG_Deck_Loader_-_EF8B06_DX_-",
+  "kind": "object",
+  "path": "ObjectStates/250",
+  "path_tokens": [
+    "ObjectStates",
+    250
+  ],
+  "GUID": "5aebeb",
+  "Name": "Custom_Model_Infinite_Bag",
+  "Nickname": "[00B4FF]MTG Deck Loader[-] [EF8B06]DX[-]",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "2308053cfc1115609d57c158ff13c943aa126eba715e6585ef0d81c28d21540e",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 7858,
+  "XmlUI_bytes": 0
+}

@@ -1,0 +1,20 @@
+{
+  "id": "00207_d1_62e99d_Turn_Skipper",
+  "kind": "object",
+  "path": "ObjectStates/235/ContainedObjects/0",
+  "path_tokens": [
+    "ObjectStates",
+    235,
+    "ContainedObjects",
+    0
+  ],
+  "GUID": "62e99d",
+  "Name": "Custom_Assetbundle",
+  "Nickname": "Turn Skipper",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "d6331aa178b587ff5e38676a847108e1847a8428b5f7b5c6ca24120280310490",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 1561,
+  "XmlUI_bytes": 0
+}

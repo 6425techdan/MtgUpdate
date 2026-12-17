@@ -1,0 +1,22 @@
+{
+  "id": "00182_d2_9c48a1_i_Card_Stamp_Tool_i",
+  "kind": "object",
+  "path": "ObjectStates/221/ContainedObjects/0/ContainedObjects/22",
+  "path_tokens": [
+    "ObjectStates",
+    221,
+    "ContainedObjects",
+    0,
+    "ContainedObjects",
+    22
+  ],
+  "GUID": "9c48a1",
+  "Name": "PiecePack_Suns",
+  "Nickname": "[i]Card Stamp Tool[/i]",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "375f8c0599c77da2f4823b927c855d8a70ae1eeff5b5fa1f3736149915d0d50b",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 3654,
+  "XmlUI_bytes": 0
+}

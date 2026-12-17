@@ -1,0 +1,18 @@
+{
+  "id": "00197_d0_d075c6_b_Dungeon_of_the_Mad_Mage_b",
+  "kind": "object",
+  "path": "ObjectStates/228",
+  "path_tokens": [
+    "ObjectStates",
+    228
+  ],
+  "GUID": "d075c6",
+  "Name": "Card",
+  "Nickname": "[b]Dungeon of the Mad Mage[/b]",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "f59c591dd9e5a67518b96d252414d25baab7249c63b859f33f624c104796d6ca",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 6231,
+  "XmlUI_bytes": 0
+}

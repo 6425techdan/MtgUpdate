@@ -1,0 +1,22 @@
+{
+  "id": "00167_d2_5e98cd_Atla_Palani_Enabler",
+  "kind": "object",
+  "path": "ObjectStates/221/ContainedObjects/0/ContainedObjects/7",
+  "path_tokens": [
+    "ObjectStates",
+    221,
+    "ContainedObjects",
+    0,
+    "ContainedObjects",
+    7
+  ],
+  "GUID": "5e98cd",
+  "Name": "Custom_Token",
+  "Nickname": "Atla Palani Enabler",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "a34f905707e0bf49490adccb37e7c0483b0be152750a0b874b957eb89d5ad92b",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 5923,
+  "XmlUI_bytes": 0
+}

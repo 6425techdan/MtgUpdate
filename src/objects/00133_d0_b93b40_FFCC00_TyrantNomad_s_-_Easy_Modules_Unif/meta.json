@@ -1,0 +1,18 @@
+{
+  "id": "00133_d0_b93b40_FFCC00_TyrantNomad_s_-_Easy_Modules_Unif",
+  "kind": "object",
+  "path": "ObjectStates/186",
+  "path_tokens": [
+    "ObjectStates",
+    186
+  ],
+  "GUID": "b93b40",
+  "Name": "PiecePack_Arms",
+  "Nickname": "[FFCC00]TyrantNomad's[-]\r\nEasy Modules Unified",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "63e5fc8bfde82a0e047921bf54b4a3d7ee7a7be04f1061a496eafe34da5ec404",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 119201,
+  "XmlUI_bytes": 0
+}

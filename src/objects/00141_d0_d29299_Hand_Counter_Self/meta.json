@@ -1,0 +1,18 @@
+{
+  "id": "00141_d0_d29299_Hand_Counter_Self",
+  "kind": "object",
+  "path": "ObjectStates/194",
+  "path_tokens": [
+    "ObjectStates",
+    194
+  ],
+  "GUID": "d29299",
+  "Name": "BlockSquare",
+  "Nickname": "Hand Counter (Self)",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "3f5a88e3a980336f03d865ad524bff76525ec853379640355f32f36c98e8a30e",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 1952,
+  "XmlUI_bytes": 0
+}

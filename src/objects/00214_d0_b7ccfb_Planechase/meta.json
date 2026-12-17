@@ -1,0 +1,18 @@
+{
+  "id": "00214_d0_b7ccfb_Planechase",
+  "kind": "object",
+  "path": "ObjectStates/244",
+  "path_tokens": [
+    "ObjectStates",
+    244
+  ],
+  "GUID": "b7ccfb",
+  "Name": "Custom_Model_Bag",
+  "Nickname": "Planechase",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "8df57533977e3c2b9c1ebed7c8351ad367393d6927c9ed67996872bea108159a",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 18564,
+  "XmlUI_bytes": 0
+}

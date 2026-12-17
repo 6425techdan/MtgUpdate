@@ -1,0 +1,18 @@
+{
+  "id": "00118_d0_e0d9cc_Counter",
+  "kind": "object",
+  "path": "ObjectStates/171",
+  "path_tokens": [
+    "ObjectStates",
+    171
+  ],
+  "GUID": "e0d9cc",
+  "Name": "Custom_Token",
+  "Nickname": "Counter",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "9f821e552f48cf32bc57cfb7b55c37ade3c62050c9b90d73dff7746412586047",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 338,
+  "XmlUI_bytes": 0
+}

@@ -1,0 +1,18 @@
+{
+  "id": "00157_d0_c2df33_Phasing",
+  "kind": "object",
+  "path": "ObjectStates/218",
+  "path_tokens": [
+    "ObjectStates",
+    218
+  ],
+  "GUID": "c2df33",
+  "Name": "PiecePack_Arms",
+  "Nickname": "Phasing",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "0b720d9e648b30ad8ce8d8d7ceea82041162fe6e80dd1f27541d4b75cbff31c4",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 3391,
+  "XmlUI_bytes": 0
+}

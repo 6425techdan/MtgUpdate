@@ -1,0 +1,22 @@
+{
+  "id": "00174_d2_cdd2cc_get_basic_land",
+  "kind": "object",
+  "path": "ObjectStates/221/ContainedObjects/0/ContainedObjects/14",
+  "path_tokens": [
+    "ObjectStates",
+    221,
+    "ContainedObjects",
+    0,
+    "ContainedObjects",
+    14
+  ],
+  "GUID": "cdd2cc",
+  "Name": "Custom_Token",
+  "Nickname": "get basic land",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "cd8e46ff82fecff891379faf08310584f6e73b6e25ee1e88d00300ad5fa2f88a",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 1837,
+  "XmlUI_bytes": 0
+}

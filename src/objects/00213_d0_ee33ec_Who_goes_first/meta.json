@@ -1,0 +1,18 @@
+{
+  "id": "00213_d0_ee33ec_Who_goes_first",
+  "kind": "object",
+  "path": "ObjectStates/243",
+  "path_tokens": [
+    "ObjectStates",
+    243
+  ],
+  "GUID": "ee33ec",
+  "Name": "Custom_Dice",
+  "Nickname": "Who goes first?",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "8673aba5d3a41e0dd07b60d56cf8d55f9a37326b9af9f86614b2dae11ae2d5a6",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 5243,
+  "XmlUI_bytes": 0
+}

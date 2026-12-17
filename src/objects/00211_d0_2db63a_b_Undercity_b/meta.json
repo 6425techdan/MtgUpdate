@@ -1,0 +1,18 @@
+{
+  "id": "00211_d0_2db63a_b_Undercity_b",
+  "kind": "object",
+  "path": "ObjectStates/241",
+  "path_tokens": [
+    "ObjectStates",
+    241
+  ],
+  "GUID": "2db63a",
+  "Name": "Card",
+  "Nickname": "[b]Undercity[/b]",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "05cea4e4fa932d67ba84f91e46d040b65ecfb3f50c4cf74fb5020ff96880f94d",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 6323,
+  "XmlUI_bytes": 0
+}

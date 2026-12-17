@@ -1,0 +1,22 @@
+{
+  "id": "00166_d2_a0464f_Indomitable_Creativity_Enabler",
+  "kind": "object",
+  "path": "ObjectStates/221/ContainedObjects/0/ContainedObjects/6",
+  "path_tokens": [
+    "ObjectStates",
+    221,
+    "ContainedObjects",
+    0,
+    "ContainedObjects",
+    6
+  ],
+  "GUID": "a0464f",
+  "Name": "Custom_Token",
+  "Nickname": "Indomitable Creativity Enabler",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "d49973a589961e1bd4da71f6b64dc7a19112722609515b9a6403fda0c8f10f32",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 5400,
+  "XmlUI_bytes": 0
+}

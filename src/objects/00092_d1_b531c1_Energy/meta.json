@@ -1,0 +1,20 @@
+{
+  "id": "00092_d1_b531c1_Energy",
+  "kind": "object",
+  "path": "ObjectStates/142/ContainedObjects/0",
+  "path_tokens": [
+    "ObjectStates",
+    142,
+    "ContainedObjects",
+    0
+  ],
+  "GUID": "b531c1",
+  "Name": "Custom_Token",
+  "Nickname": "Energy",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "8516d2dd8fd7eeeb688335a9c9280323bccac964de05b69ac5a8b61b90f1d0aa",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 3723,
+  "XmlUI_bytes": 0
+}

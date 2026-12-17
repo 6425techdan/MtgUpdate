@@ -1,0 +1,22 @@
+{
+  "id": "00161_d2_30f3c2_Tickets",
+  "kind": "object",
+  "path": "ObjectStates/221/ContainedObjects/0/ContainedObjects/1",
+  "path_tokens": [
+    "ObjectStates",
+    221,
+    "ContainedObjects",
+    0,
+    "ContainedObjects",
+    1
+  ],
+  "GUID": "30f3c2",
+  "Name": "Custom_Token",
+  "Nickname": "Tickets",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "8516d2dd8fd7eeeb688335a9c9280323bccac964de05b69ac5a8b61b90f1d0aa",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 3723,
+  "XmlUI_bytes": 0
+}

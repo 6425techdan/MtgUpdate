@@ -1,0 +1,18 @@
+{
+  "id": "00117_d0_2e1ed6_X_Y_Counter",
+  "kind": "object",
+  "path": "ObjectStates/170",
+  "path_tokens": [
+    "ObjectStates",
+    170
+  ],
+  "GUID": "2e1ed6",
+  "Name": "Custom_Token",
+  "Nickname": "+X/+Y Counter",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "2050f6f25ca3010cedffafa7d5a9c457b540d6adb01a3cf15bb67c8f18bb68ee",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 341,
+  "XmlUI_bytes": 0
+}

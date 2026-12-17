@@ -1,0 +1,24 @@
+{
+  "id": "00233_d3_noguid_Hammer_of_Purphoros_Legendary_Enchantmen",
+  "kind": "object",
+  "path": "ObjectStates/253/ContainedObjects/151/ContainedObjects/0/ContainedObjects/28",
+  "path_tokens": [
+    "ObjectStates",
+    253,
+    "ContainedObjects",
+    151,
+    "ContainedObjects",
+    0,
+    "ContainedObjects",
+    28
+  ],
+  "GUID": null,
+  "Name": "Card",
+  "Nickname": "Hammer of Purphoros\nLegendary Enchantment Artifact\n3 CMC",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "b75fc586fd1b49fd15a71f2e4bdcbaa4d7a2f3602a785537d765846e554ca67a",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 3177,
+  "XmlUI_bytes": 0
+}

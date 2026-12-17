@@ -1,0 +1,59 @@
+<Defaults>
+    <Text alignment="middleLeft" color="White" minWidth="10"/>
+    <InputField alignment="middleLeft"/>
+    <Toggle alignment="middleLeft" textColor="White"/>
+    <Panel alignment="middleLeft"/>
+</Defaults>
+
+<VerticalLayout id="MTGDeckLoaderAdvancedPanel" position="0 225 -10" rotation="0 0 180" width="400" height="90" spacing="0" active="false">
+
+
+    <HorizontalLayout preferredHeight="30" childForceExpandWidth="false" childForceExpandHeight="false" spacing="10">
+        <Text
+            text="Card Back:"
+            preferredHeight="30"
+        />
+        <InputField
+            flexibleWidth="1"
+            preferredHeight="30"
+            placeholder="Enter card back URL"
+            onEndEdit="UI_onCardBackInput"
+        />
+    </HorizontalLayout>
+
+    <HorizontalLayout preferredHeight="30" spacing="10">
+        <Toggle
+            onValueChanged="UI_onBlowCacheToggle"
+            fontSize="10"
+            text="Force Redownload Images"
+        />
+        <Toggle
+            onValueChanged="UI_onPNGGraphicsToggle"
+            fontSize="10"
+            text="Use PNG Graphics"
+        />
+        <Toggle
+            onValueChanged="UI_onFaceDownToggle"
+            fontSize="10"
+            text="Spawn Face-Down"
+        />
+    </HorizontalLayout>
+
+    <HorizontalLayout preferredHeight="30" spacing="10">
+        <Toggle
+            onValueChanged="UI_onSkipMaybeboardToggle"
+            fontSize="10"
+            text="Skip Maybeboard"
+        />
+        <Toggle
+            onValueChanged="UI_onSkipSideboardToggle"
+            fontSize="10"
+            text="Skip Sideboard"
+        />
+        <Toggle
+            onValueChanged="UI_onSkipTokensToggle"
+            fontSize="10"
+            text="Skip Tokens"
+        />
+    </HorizontalLayout>
+</VerticalLayout>

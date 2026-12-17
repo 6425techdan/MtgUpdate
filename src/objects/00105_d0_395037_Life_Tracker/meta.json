@@ -1,0 +1,18 @@
+{
+  "id": "00105_d0_395037_Life_Tracker",
+  "kind": "object",
+  "path": "ObjectStates/155",
+  "path_tokens": [
+    "ObjectStates",
+    155
+  ],
+  "GUID": "395037",
+  "Name": "Custom_Token",
+  "Nickname": "Life Tracker",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "df28b338a9732f02bbc33cfba45ffa5d7d4046b05e5f6cfdcc9ccbd4f2f5e2c4",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 8533,
+  "XmlUI_bytes": 0
+}

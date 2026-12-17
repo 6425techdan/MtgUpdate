@@ -1,0 +1,20 @@
+{
+  "id": "00055_d1_227d07_Quarter",
+  "kind": "object",
+  "path": "ObjectStates/80/ContainedObjects/0",
+  "path_tokens": [
+    "ObjectStates",
+    80,
+    "ContainedObjects",
+    0
+  ],
+  "GUID": "227d07",
+  "Name": "Quarter",
+  "Nickname": "",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "af75e38f018b7129cff8bed5ccaafe5900d79ff9f5fccb831729e5f6f6dadc08",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 713,
+  "XmlUI_bytes": 0
+}

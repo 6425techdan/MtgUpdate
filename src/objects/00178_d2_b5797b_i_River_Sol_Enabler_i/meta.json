@@ -1,0 +1,22 @@
+{
+  "id": "00178_d2_b5797b_i_River_Sol_Enabler_i",
+  "kind": "object",
+  "path": "ObjectStates/221/ContainedObjects/0/ContainedObjects/18",
+  "path_tokens": [
+    "ObjectStates",
+    221,
+    "ContainedObjects",
+    0,
+    "ContainedObjects",
+    18
+  ],
+  "GUID": "b5797b",
+  "Name": "Custom_Token",
+  "Nickname": "[i]River Sol Enabler[/i]",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "9a368e933a59899867ee59ff7aa392dd2ceca0e359eb5e3e0c7e3fbf45fe1b80",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 2024,
+  "XmlUI_bytes": 0
+}

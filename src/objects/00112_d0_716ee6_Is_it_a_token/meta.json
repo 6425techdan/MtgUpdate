@@ -1,0 +1,18 @@
+{
+  "id": "00112_d0_716ee6_Is_it_a_token",
+  "kind": "object",
+  "path": "ObjectStates/165",
+  "path_tokens": [
+    "ObjectStates",
+    165
+  ],
+  "GUID": "716ee6",
+  "Name": "PiecePack_Arms",
+  "Nickname": "Is it a token?",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "3bccc1e8f2a4b7056164a2ce6b7e8e5f293a2aaff0dedfb7a8000d7e457683ff",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 2259,
+  "XmlUI_bytes": 0
+}

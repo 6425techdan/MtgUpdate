@@ -1,0 +1,24 @@
+{
+  "id": "00018_d3_e8fe44_The_Wearer_of_Masks_Identity_Traitor_i_M",
+  "kind": "object",
+  "path": "ObjectStates/36/ContainedObjects/0/ContainedObjects/1/ContainedObjects/10",
+  "path_tokens": [
+    "ObjectStates",
+    36,
+    "ContainedObjects",
+    0,
+    "ContainedObjects",
+    1,
+    "ContainedObjects",
+    10
+  ],
+  "GUID": "e8fe44",
+  "Name": "Card",
+  "Nickname": "The Wearer of Masks\nIdentity — Traitor\n[i]Mythic[/i]",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "8fbcb5dd7a638bd8d7c6e86fcd1c5dbb62ef4eec7e187449d750c3ac1f962a7c",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 29287,
+  "XmlUI_bytes": 0
+}

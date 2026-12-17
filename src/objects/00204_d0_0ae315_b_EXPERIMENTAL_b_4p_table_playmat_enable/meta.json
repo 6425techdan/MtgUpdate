@@ -1,0 +1,18 @@
+{
+  "id": "00204_d0_0ae315_b_EXPERIMENTAL_b_4p_table_playmat_enable",
+  "kind": "object",
+  "path": "ObjectStates/232",
+  "path_tokens": [
+    "ObjectStates",
+    232
+  ],
+  "GUID": "0ae315",
+  "Name": "PiecePack_Suns",
+  "Nickname": "          [b]EXPERIMENTAL[/b]\r\n4p table playmat enabler",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "1053ce963afb151a51571e5ca7f050d6df6c97f70ec954b8bc3509855c98c7f0",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 2418,
+  "XmlUI_bytes": 0
+}

@@ -1,0 +1,18 @@
+{
+  "id": "00110_d0_540e21_Pirate_Cannon",
+  "kind": "object",
+  "path": "ObjectStates/163",
+  "path_tokens": [
+    "ObjectStates",
+    163
+  ],
+  "GUID": "540e21",
+  "Name": "Custom_Assetbundle",
+  "Nickname": "Pirate Cannon",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "31ae97cebc8b02725fef087f284685a80f0f78bd279bce129d5030042360d4cf",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 12167,
+  "XmlUI_bytes": 0
+}

@@ -1,0 +1,20 @@
+{
+  "id": "00188_d1_f598ea_Reset_Readiness_Tokens",
+  "kind": "object",
+  "path": "ObjectStates/222/ContainedObjects/1",
+  "path_tokens": [
+    "ObjectStates",
+    222,
+    "ContainedObjects",
+    1
+  ],
+  "GUID": "f598ea",
+  "Name": "BlockSquare",
+  "Nickname": "Reset Readiness Tokens",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "5702b1bc03c8d171b1914849a713cb0d943147f2baae51df2187b93077ef3db4",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 750,
+  "XmlUI_bytes": 0
+}

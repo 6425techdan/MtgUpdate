@@ -1,0 +1,22 @@
+{
+  "id": "00184_d2_33c58f_turn_phase_announcer",
+  "kind": "object",
+  "path": "ObjectStates/221/ContainedObjects/0/ContainedObjects/24",
+  "path_tokens": [
+    "ObjectStates",
+    221,
+    "ContainedObjects",
+    0,
+    "ContainedObjects",
+    24
+  ],
+  "GUID": "33c58f",
+  "Name": "PiecePack_Suns",
+  "Nickname": "turn phase announcer",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "4f19e37d0dc8a02ccd1bb80771b0874ec8b03a39db18df1f8db15723c07b08c6",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 1619,
+  "XmlUI_bytes": 0
+}

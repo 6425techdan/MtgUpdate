@@ -1,0 +1,18 @@
+{
+  "id": "00144_d0_57b8f3_Timer",
+  "kind": "object",
+  "path": "ObjectStates/197",
+  "path_tokens": [
+    "ObjectStates",
+    197
+  ],
+  "GUID": "57b8f3",
+  "Name": "BlockSquare",
+  "Nickname": "Timer",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "dbe84218d18dd8670489d976270b2dc8c6d9bdb793096c8ad16948e86256f4e5",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 5580,
+  "XmlUI_bytes": 0
+}

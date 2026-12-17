@@ -1,0 +1,24 @@
+{
+  "id": "00030_d3_4a9a17_The_Queen_of_Light_Identity_Leader_i_Unc",
+  "kind": "object",
+  "path": "ObjectStates/36/ContainedObjects/0/ContainedObjects/4/ContainedObjects/8",
+  "path_tokens": [
+    "ObjectStates",
+    36,
+    "ContainedObjects",
+    0,
+    "ContainedObjects",
+    4,
+    "ContainedObjects",
+    8
+  ],
+  "GUID": "4a9a17",
+  "Name": "Card",
+  "Nickname": "The Queen of Light\nIdentity — Leader\n[i]Uncommon[/i]",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "31b4158f6e1f9ba1afb496707f05e8acb0762e7b8f780d7dada1e5dc7f7e714a",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 1308,
+  "XmlUI_bytes": 0
+}

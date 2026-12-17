@@ -1,0 +1,18 @@
+{
+  "id": "00196_d0_df09d5_b_Lost_Mine_of_Phandelver_b",
+  "kind": "object",
+  "path": "ObjectStates/227",
+  "path_tokens": [
+    "ObjectStates",
+    227
+  ],
+  "GUID": "df09d5",
+  "Name": "Card",
+  "Nickname": "[b]Lost Mine of Phandelver[/b]",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "a6b19379539113daf7b38b6bd9b053ca29520a4447e2278bb60d76121ade49a2",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 5654,
+  "XmlUI_bytes": 0
+}

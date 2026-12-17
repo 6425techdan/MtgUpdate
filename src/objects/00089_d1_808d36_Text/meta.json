@@ -1,0 +1,20 @@
+{
+  "id": "00089_d1_808d36_Text",
+  "kind": "object",
+  "path": "ObjectStates/139/ContainedObjects/0",
+  "path_tokens": [
+    "ObjectStates",
+    139,
+    "ContainedObjects",
+    0
+  ],
+  "GUID": "808d36",
+  "Name": "Custom_Token",
+  "Nickname": "Text",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "d53b157895bc7582f972b514707c034716416614862222bcaf9963f9de96c64f",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 5489,
+  "XmlUI_bytes": 0
+}

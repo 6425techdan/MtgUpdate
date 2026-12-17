@@ -1,0 +1,18 @@
+{
+  "id": "00209_d0_ae12d3_πKeywords",
+  "kind": "object",
+  "path": "ObjectStates/237",
+  "path_tokens": [
+    "ObjectStates",
+    237
+  ],
+  "GUID": "ae12d3",
+  "Name": "PiecePack_Arms",
+  "Nickname": "πKeywords",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "5f00fd479f1c3e03bb094e8cbe07ae33eb82de96c9c437576a7dce9898a076e5",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 24219,
+  "XmlUI_bytes": 0
+}

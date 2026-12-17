@@ -1,0 +1,18 @@
+{
+  "id": "00158_d0_fb6538_hold_alt",
+  "kind": "object",
+  "path": "ObjectStates/219",
+  "path_tokens": [
+    "ObjectStates",
+    219
+  ],
+  "GUID": "fb6538",
+  "Name": "BlockSquare",
+  "Nickname": "hold alt",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "83aa7040cbb16ab16da7bb3d885b1cac43a6a859696851993fd1f71281a331a9",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 383,
+  "XmlUI_bytes": 0
+}

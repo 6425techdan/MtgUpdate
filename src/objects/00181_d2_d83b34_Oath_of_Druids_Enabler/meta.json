@@ -1,0 +1,22 @@
+{
+  "id": "00181_d2_d83b34_Oath_of_Druids_Enabler",
+  "kind": "object",
+  "path": "ObjectStates/221/ContainedObjects/0/ContainedObjects/21",
+  "path_tokens": [
+    "ObjectStates",
+    221,
+    "ContainedObjects",
+    0,
+    "ContainedObjects",
+    21
+  ],
+  "GUID": "d83b34",
+  "Name": "Custom_Token",
+  "Nickname": "Oath of Druids Enabler",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "e6618b98a7e7d5965783cb9f218228a5f7900cae68c1767603ae6ab50cccfa97",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 3655,
+  "XmlUI_bytes": 0
+}

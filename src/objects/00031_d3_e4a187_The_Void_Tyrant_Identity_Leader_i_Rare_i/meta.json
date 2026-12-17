@@ -1,0 +1,24 @@
+{
+  "id": "00031_d3_e4a187_The_Void_Tyrant_Identity_Leader_i_Rare_i",
+  "kind": "object",
+  "path": "ObjectStates/36/ContainedObjects/0/ContainedObjects/4/ContainedObjects/10",
+  "path_tokens": [
+    "ObjectStates",
+    36,
+    "ContainedObjects",
+    0,
+    "ContainedObjects",
+    4,
+    "ContainedObjects",
+    10
+  ],
+  "GUID": "e4a187",
+  "Name": "Card",
+  "Nickname": "The Void Tyrant\nIdentity — Leader\n[i]Rare[/i]",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "32aaab92f0724b4a00576164c61227dd54c0aa1ffa3612881eb2189e5ec3006d",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 1300,
+  "XmlUI_bytes": 0
+}

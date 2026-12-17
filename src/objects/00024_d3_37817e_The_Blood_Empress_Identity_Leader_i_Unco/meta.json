@@ -1,0 +1,24 @@
+{
+  "id": "00024_d3_37817e_The_Blood_Empress_Identity_Leader_i_Unco",
+  "kind": "object",
+  "path": "ObjectStates/36/ContainedObjects/0/ContainedObjects/4/ContainedObjects/0",
+  "path_tokens": [
+    "ObjectStates",
+    36,
+    "ContainedObjects",
+    0,
+    "ContainedObjects",
+    4,
+    "ContainedObjects",
+    0
+  ],
+  "GUID": "37817e",
+  "Name": "Card",
+  "Nickname": "The Blood Empress\nIdentity — Leader\n[i]Uncommon[/i]",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "0381b88ad33dea968f49b7f9cffd1af23d822dff16d8ba0f4cc8d467f5e5c114",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 2771,
+  "XmlUI_bytes": 0
+}

@@ -1,0 +1,18 @@
+{
+  "id": "00088_d0_1f2263_Loyality_Counter",
+  "kind": "object",
+  "path": "ObjectStates/138",
+  "path_tokens": [
+    "ObjectStates",
+    138
+  ],
+  "GUID": "1f2263",
+  "Name": "Custom_Token",
+  "Nickname": "Loyality Counter",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "c83c000a3453ea3ef28f196bf71ba4afd30d0586351ba017d4a25a8c0053c20f",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 346,
+  "XmlUI_bytes": 0
+}

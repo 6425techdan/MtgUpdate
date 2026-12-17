@@ -1,0 +1,24 @@
+{
+  "id": "00022_d3_99809a_The_Marshal_Identity_Guardian_i_Uncommon",
+  "kind": "object",
+  "path": "ObjectStates/36/ContainedObjects/0/ContainedObjects/3/ContainedObjects/10",
+  "path_tokens": [
+    "ObjectStates",
+    36,
+    "ContainedObjects",
+    0,
+    "ContainedObjects",
+    3,
+    "ContainedObjects",
+    10
+  ],
+  "GUID": "99809a",
+  "Name": "Card",
+  "Nickname": "The Marshal\nIdentity — Guardian\n[i]Uncommon[/i]",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "8a140adc2ba956da51cb0b0974d035f20b59b68395ae7972334e6c9d330ad667",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 101793,
+  "XmlUI_bytes": 0
+}

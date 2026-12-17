@@ -1,0 +1,20 @@
+{
+  "id": "00111_d1_1fc1e0_Rhystic_Block_1",
+  "kind": "object",
+  "path": "ObjectStates/164/ContainedObjects/0",
+  "path_tokens": [
+    "ObjectStates",
+    164,
+    "ContainedObjects",
+    0
+  ],
+  "GUID": "1fc1e0",
+  "Name": "Custom_Token",
+  "Nickname": "Rhystic Block 1",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "6113856f6251ce198bf2231983fc1933a701bae682f590d1b6ea139fe8defe24",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 1112,
+  "XmlUI_bytes": 0
+}

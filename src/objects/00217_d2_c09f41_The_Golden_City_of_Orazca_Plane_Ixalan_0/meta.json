@@ -1,0 +1,22 @@
+{
+  "id": "00217_d2_c09f41_The_Golden_City_of_Orazca_Plane_Ixalan_0",
+  "kind": "object",
+  "path": "ObjectStates/244/ContainedObjects/4/ContainedObjects/44",
+  "path_tokens": [
+    "ObjectStates",
+    244,
+    "ContainedObjects",
+    4,
+    "ContainedObjects",
+    44
+  ],
+  "GUID": "c09f41",
+  "Name": "Card",
+  "Nickname": "The Golden City of Orazca\nPlane — Ixalan 0CMC",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "0b75c01ae7628fc3d34698924dd749bd4098b0ac2acf3484693b5d471d53cf39",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 3111,
+  "XmlUI_bytes": 0
+}

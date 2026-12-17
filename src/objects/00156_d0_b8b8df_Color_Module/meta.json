@@ -1,0 +1,18 @@
+{
+  "id": "00156_d0_b8b8df_Color_Module",
+  "kind": "object",
+  "path": "ObjectStates/217",
+  "path_tokens": [
+    "ObjectStates",
+    217
+  ],
+  "GUID": "b8b8df",
+  "Name": "PiecePack_Arms",
+  "Nickname": "Color Module",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "6efe94875abdf2df5a11ad1d303f9e3bc7c199efb0b3002d12beb7f77a2a2b56",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 5208,
+  "XmlUI_bytes": 0
+}

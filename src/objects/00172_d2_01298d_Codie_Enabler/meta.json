@@ -1,0 +1,22 @@
+{
+  "id": "00172_d2_01298d_Codie_Enabler",
+  "kind": "object",
+  "path": "ObjectStates/221/ContainedObjects/0/ContainedObjects/12",
+  "path_tokens": [
+    "ObjectStates",
+    221,
+    "ContainedObjects",
+    0,
+    "ContainedObjects",
+    12
+  ],
+  "GUID": "01298d",
+  "Name": "Custom_Token",
+  "Nickname": "Codie Enabler",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "a5a629d399bc9c167640b508ec92f6279d9f5f985cceb8a9e48f6ab5c827c26f",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 5263,
+  "XmlUI_bytes": 0
+}

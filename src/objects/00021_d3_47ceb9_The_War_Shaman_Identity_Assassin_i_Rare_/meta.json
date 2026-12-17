@@ -1,0 +1,24 @@
+{
+  "id": "00021_d3_47ceb9_The_War_Shaman_Identity_Assassin_i_Rare_",
+  "kind": "object",
+  "path": "ObjectStates/36/ContainedObjects/0/ContainedObjects/2/ContainedObjects/13",
+  "path_tokens": [
+    "ObjectStates",
+    36,
+    "ContainedObjects",
+    0,
+    "ContainedObjects",
+    2,
+    "ContainedObjects",
+    13
+  ],
+  "GUID": "47ceb9",
+  "Name": "Card",
+  "Nickname": "The War Shaman\nIdentity — Assassin\n[i]Rare[/i]",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "9384dfe32dda459a14da880ca027ed627b2411bb7e69f740acb1861984c0f860",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 2776,
+  "XmlUI_bytes": 0
+}

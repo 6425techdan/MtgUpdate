@@ -1,0 +1,20 @@
+{
+  "id": "00146_d1_dceed5_Red_Commander_Damage",
+  "kind": "object",
+  "path": "ObjectStates/199/ContainedObjects/0",
+  "path_tokens": [
+    "ObjectStates",
+    199,
+    "ContainedObjects",
+    0
+  ],
+  "GUID": "dceed5",
+  "Name": "Custom_Token",
+  "Nickname": "Red Commander Damage",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "cd9780591ba8f1a4f8ea8a8b4eca34ceefa15e971fd21c0a5d82d93273802211",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 3685,
+  "XmlUI_bytes": 0
+}

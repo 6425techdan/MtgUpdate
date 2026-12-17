@@ -1,0 +1,24 @@
+{
+  "id": "00023_d3_be1838_The_Summoner_Identity_Guardian_i_Rare_i",
+  "kind": "object",
+  "path": "ObjectStates/36/ContainedObjects/0/ContainedObjects/3/ContainedObjects/13",
+  "path_tokens": [
+    "ObjectStates",
+    36,
+    "ContainedObjects",
+    0,
+    "ContainedObjects",
+    3,
+    "ContainedObjects",
+    13
+  ],
+  "GUID": "be1838",
+  "Name": "Card",
+  "Nickname": "The Summoner\nIdentity — Guardian\n[i]Rare[/i]",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "efed8883835227a2b93ac464a85e377f4d65226b903db9d814265ec48f58783d",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 2760,
+  "XmlUI_bytes": 0
+}

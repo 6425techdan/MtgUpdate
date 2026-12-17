@@ -1,0 +1,18 @@
+{
+  "id": "00014_d0_5006a4_Deck_Lister",
+  "kind": "object",
+  "path": "ObjectStates/35",
+  "path_tokens": [
+    "ObjectStates",
+    35
+  ],
+  "GUID": "5006a4",
+  "Name": "BlockSquare",
+  "Nickname": "Deck Lister",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "4b4167d9873f5468b16728ddbe2e3a4484be643853cd9fc33ff13812c3d2e7bb",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 2899,
+  "XmlUI_bytes": 0
+}

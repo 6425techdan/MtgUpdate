@@ -1,0 +1,22 @@
+{
+  "id": "00168_d2_1ba507_Chaos_Wand_Enabler",
+  "kind": "object",
+  "path": "ObjectStates/221/ContainedObjects/0/ContainedObjects/8",
+  "path_tokens": [
+    "ObjectStates",
+    221,
+    "ContainedObjects",
+    0,
+    "ContainedObjects",
+    8
+  ],
+  "GUID": "1ba507",
+  "Name": "Custom_Token",
+  "Nickname": "Chaos Wand Enabler",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "3a2b6b13f2de4c21fe4bed4a4e1de2dc74a4978b0a7e2c2b0fedb65f8d2fd4c7",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 3510,
+  "XmlUI_bytes": 0
+}

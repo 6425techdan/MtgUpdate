@@ -1,0 +1,20 @@
+{
+  "id": "00200_d1_f85b39_Ready",
+  "kind": "object",
+  "path": "ObjectStates/231/ContainedObjects/0",
+  "path_tokens": [
+    "ObjectStates",
+    231,
+    "ContainedObjects",
+    0
+  ],
+  "GUID": "f85b39",
+  "Name": "Custom_Model",
+  "Nickname": "Ready?",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "ad777ca421c848682843733e863b8f12f4b7345de3f37e9bb54b40b1f88eb52b",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 35,
+  "XmlUI_bytes": 0
+}

@@ -1,0 +1,18 @@
+{
+  "id": "00198_d0_4e8c7b_b_Day_b",
+  "kind": "object",
+  "path": "ObjectStates/229",
+  "path_tokens": [
+    "ObjectStates",
+    229
+  ],
+  "GUID": "4e8c7b",
+  "Name": "Card",
+  "Nickname": "[b]Day[/b]",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "ea742660bc719585fac646b4de6f5eb8a5236dc9ee292efe1ec80716297680a1",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 1158,
+  "XmlUI_bytes": 0
+}

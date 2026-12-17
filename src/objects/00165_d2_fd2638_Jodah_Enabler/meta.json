@@ -1,0 +1,22 @@
+{
+  "id": "00165_d2_fd2638_Jodah_Enabler",
+  "kind": "object",
+  "path": "ObjectStates/221/ContainedObjects/0/ContainedObjects/5",
+  "path_tokens": [
+    "ObjectStates",
+    221,
+    "ContainedObjects",
+    0,
+    "ContainedObjects",
+    5
+  ],
+  "GUID": "fd2638",
+  "Name": "Custom_Token",
+  "Nickname": "Jodah Enabler",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "502dd866164b4723c1f0c5964ac0a0a87b641a7e828b4efc385c66c5fde55cfe",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 5553,
+  "XmlUI_bytes": 0
+}

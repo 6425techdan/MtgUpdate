@@ -39,16 +39,19 @@ Wrexz is the **behavioral/target** baseline, not sole provenance. M2+ reverse-en
 
 ## M3 — Repeatable development workflow
 
-See [M3_HANDOFF.md](M3_HANDOFF.md).
+See [DEVELOPMENT_WORKFLOW.md](DEVELOPMENT_WORKFLOW.md), [ROUNDTRIP_EVIDENCE.md](ROUNDTRIP_EVIDENCE.md), [M3_HANDOFF.md](M3_HANDOFF.md).
 
-- [ ] Choose edit path: External Editor API and/or extract-inject tooling
-- [ ] Organize editable source under `src/` if extract path wins
-- [ ] Prove no-change round trip (hash or behavioral)
-- [ ] Document recovery from `refs/workshop/`
+- [x] Choose edit path: file extract/inject (`tools/tts_roundtrip.py`); External Editor optional later
+- [x] Organize editable source under `src/`
+- [x] Prove no-change round trip (script SHA + parsed-tree equality; raw SHA may differ)
+- [x] Document recovery from `refs/workshop/`
+- [x] M4 handoff ([M4_HANDOFF.md](M4_HANDOFF.md))
 
 **Exit:** Safe edit → load loop without corrupting refs.
 
 ## M4 — Stabilization
+
+See [M4_HANDOFF.md](M4_HANDOFF.md).
 
 - [ ] Prioritize reproducible defects (importer, Kirby security, Cascade, TTS 2.0 perms)
 - [ ] Fix highest-impact issue with evidence + regression notes

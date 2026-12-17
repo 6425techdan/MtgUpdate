@@ -1,0 +1,24 @@
+{
+  "id": "00026_d3_d8427d_The_Gathering_Identity_Leader_i_Mythic_i",
+  "kind": "object",
+  "path": "ObjectStates/36/ContainedObjects/0/ContainedObjects/4/ContainedObjects/3",
+  "path_tokens": [
+    "ObjectStates",
+    36,
+    "ContainedObjects",
+    0,
+    "ContainedObjects",
+    4,
+    "ContainedObjects",
+    3
+  ],
+  "GUID": "d8427d",
+  "Name": "Card",
+  "Nickname": "The Gathering\nIdentity — Leader\n[i]Mythic[/i]",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "6edf3354ebd8fe2a290bc92fc0afd2642ee091a3ce08d2219e91141a82a35028",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 8219,
+  "XmlUI_bytes": 0
+}

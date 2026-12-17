@@ -1,0 +1,18 @@
+{
+  "id": "00106_d0_c369d7_πMenu",
+  "kind": "object",
+  "path": "ObjectStates/158",
+  "path_tokens": [
+    "ObjectStates",
+    158
+  ],
+  "GUID": "c369d7",
+  "Name": "PiecePack_Arms",
+  "Nickname": "πMenu",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "faa90f42a1c2e489ba70d3005f9756d14eed6e02c4e6da62f5e8492635f513d1",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 8364,
+  "XmlUI_bytes": 0
+}

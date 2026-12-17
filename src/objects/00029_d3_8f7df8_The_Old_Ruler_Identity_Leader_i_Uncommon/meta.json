@@ -1,0 +1,24 @@
+{
+  "id": "00029_d3_8f7df8_The_Old_Ruler_Identity_Leader_i_Uncommon",
+  "kind": "object",
+  "path": "ObjectStates/36/ContainedObjects/0/ContainedObjects/4/ContainedObjects/7",
+  "path_tokens": [
+    "ObjectStates",
+    36,
+    "ContainedObjects",
+    0,
+    "ContainedObjects",
+    4,
+    "ContainedObjects",
+    7
+  ],
+  "GUID": "8f7df8",
+  "Name": "Card",
+  "Nickname": "The Old Ruler\nIdentity — Leader\n[i]Uncommon[/i]",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "1881941e4830901a4f322891e1c6b5804590ec494088c6f339f76f04ee598d24",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 2820,
+  "XmlUI_bytes": 0
+}

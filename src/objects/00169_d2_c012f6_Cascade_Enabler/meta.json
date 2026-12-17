@@ -1,0 +1,22 @@
+{
+  "id": "00169_d2_c012f6_Cascade_Enabler",
+  "kind": "object",
+  "path": "ObjectStates/221/ContainedObjects/0/ContainedObjects/9",
+  "path_tokens": [
+    "ObjectStates",
+    221,
+    "ContainedObjects",
+    0,
+    "ContainedObjects",
+    9
+  ],
+  "GUID": "c012f6",
+  "Name": "Custom_Token",
+  "Nickname": "Cascade Enabler",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "03efab6e4f2b20c4cf99fa2c407c9989279fb45561683ca1c844a65aaab99737",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 8831,
+  "XmlUI_bytes": 0
+}

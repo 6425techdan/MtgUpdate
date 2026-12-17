@@ -1,0 +1,18 @@
+{
+  "id": "00195_d0_4563bf_Hand_Counter_Screen",
+  "kind": "object",
+  "path": "ObjectStates/226",
+  "path_tokens": [
+    "ObjectStates",
+    226
+  ],
+  "GUID": "4563bf",
+  "Name": "Custom_Model",
+  "Nickname": "Hand Counter Screen",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "258c40e8793dadd9b8a937139781ff18b00d2cc1ff471b8f52268e5c80b6926e",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 513,
+  "XmlUI_bytes": 0
+}

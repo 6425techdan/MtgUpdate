@@ -1,0 +1,18 @@
+{
+  "id": "00206_d0_ddf5de_b_rikrassen_s_b_MTG_Deck_Draft_Cube_Impo",
+  "kind": "object",
+  "path": "ObjectStates/234",
+  "path_tokens": [
+    "ObjectStates",
+    234
+  ],
+  "GUID": "ddf5de",
+  "Name": "Custom_Tile",
+  "Nickname": "                 [b]rikrassen's[/b]\nMTG Deck/Draft/Cube Importer",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "ada9489dde8cf01c24368caefcea324f39d8bc35650d116b4f4e7657a287c93a",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 32540,
+  "XmlUI_bytes": 0
+}

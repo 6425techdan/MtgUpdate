@@ -1,0 +1,20 @@
+{
+  "id": "00100_d1_3aad21_Loyality_Counter",
+  "kind": "object",
+  "path": "ObjectStates/150/ContainedObjects/0",
+  "path_tokens": [
+    "ObjectStates",
+    150,
+    "ContainedObjects",
+    0
+  ],
+  "GUID": "3aad21",
+  "Name": "Custom_Token",
+  "Nickname": "Loyality Counter",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "1a2d80664c2abfcf642ba3cdd0bcd447592fc447ef3b796741bb6d64f84b0703",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 4539,
+  "XmlUI_bytes": 0
+}

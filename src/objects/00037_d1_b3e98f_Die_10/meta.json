@@ -1,0 +1,20 @@
+{
+  "id": "00037_d1_b3e98f_Die_10",
+  "kind": "object",
+  "path": "ObjectStates/52/ContainedObjects/0",
+  "path_tokens": [
+    "ObjectStates",
+    52,
+    "ContainedObjects",
+    0
+  ],
+  "GUID": "b3e98f",
+  "Name": "Die_10",
+  "Nickname": "",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "9a386a8c73296bc850ec93e6b36729fae1fefae5d7361400a8bb4071c8b78318",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 2599,
+  "XmlUI_bytes": 0
+}

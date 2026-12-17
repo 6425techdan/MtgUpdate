@@ -1,0 +1,18 @@
+{
+  "id": "00114_d0_cd83de_Auto_Player_Promoter",
+  "kind": "object",
+  "path": "ObjectStates/167",
+  "path_tokens": [
+    "ObjectStates",
+    167
+  ],
+  "GUID": "cd83de",
+  "Name": "PiecePack_Crowns",
+  "Nickname": "Auto Player Promoter",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "d459324cf912b08b3707ea4a1d84fce939ed0256d1d7689c16de0369cd906c66",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 7132,
+  "XmlUI_bytes": 0
+}

@@ -1,0 +1,18 @@
+{
+  "id": "00223_d0_82bf98_PiecePack_Crowns",
+  "kind": "object",
+  "path": "ObjectStates/249",
+  "path_tokens": [
+    "ObjectStates",
+    249
+  ],
+  "GUID": "82bf98",
+  "Name": "PiecePack_Crowns",
+  "Nickname": "",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "9e8dde2372bac86ee0d67b787f8b73eed93a2e1ad0a2d3ad293348137e6091e0",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 2457,
+  "XmlUI_bytes": 0
+}

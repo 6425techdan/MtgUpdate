@@ -1,0 +1,18 @@
+{
+  "id": "00154_d0_dc2d88_smart_mulligan",
+  "kind": "object",
+  "path": "ObjectStates/214",
+  "path_tokens": [
+    "ObjectStates",
+    214
+  ],
+  "GUID": "dc2d88",
+  "Name": "PiecePack_Suns",
+  "Nickname": "smart mulligan",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "6a02af5d2af43326fa30664d3812ffe93f54bbfe7769471dcb3ffbce15d916b8",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 852,
+  "XmlUI_bytes": 0
+}

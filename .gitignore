@@ -13,6 +13,12 @@ workspace/*.json
 !refs/workshop/MANIFEST.md
 !workspace/README.md
 
+# Round-trip / tool scratch (reports optional locally)
+workspace/roundtrip_*.json
+__pycache__/
+*.pyc
+.pytest_cache/
+
 # Secrets and local env
 .env
 .env.*

@@ -1,0 +1,24 @@
+{
+  "id": "00016_d3_ed4631_The_Gatekeeper_Identity_Traitor_i_Uncomm",
+  "kind": "object",
+  "path": "ObjectStates/36/ContainedObjects/0/ContainedObjects/1/ContainedObjects/3",
+  "path_tokens": [
+    "ObjectStates",
+    36,
+    "ContainedObjects",
+    0,
+    "ContainedObjects",
+    1,
+    "ContainedObjects",
+    3
+  ],
+  "GUID": "ed4631",
+  "Name": "Card",
+  "Nickname": "The Gatekeeper\nIdentity — Traitor\n[i]Uncommon[/i]",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "232c8779544358a878c659715c0a957d3e85ec4d29b769db326219512707bcd0",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 4148,
+  "XmlUI_bytes": 0
+}

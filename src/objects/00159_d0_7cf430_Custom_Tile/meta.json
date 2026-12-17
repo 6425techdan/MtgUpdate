@@ -1,0 +1,18 @@
+{
+  "id": "00159_d0_7cf430_Custom_Tile",
+  "kind": "object",
+  "path": "ObjectStates/220",
+  "path_tokens": [
+    "ObjectStates",
+    220
+  ],
+  "GUID": "7cf430",
+  "Name": "Custom_Tile",
+  "Nickname": "",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "4f83d0aefe8ee42c36a17dfd91e03f134f230a390acb79c1523d42d4c8e8feff",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 1504,
+  "XmlUI_bytes": 0
+}

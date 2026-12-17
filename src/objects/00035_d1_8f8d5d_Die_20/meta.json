@@ -1,0 +1,20 @@
+{
+  "id": "00035_d1_8f8d5d_Die_20",
+  "kind": "object",
+  "path": "ObjectStates/50/ContainedObjects/0",
+  "path_tokens": [
+    "ObjectStates",
+    50,
+    "ContainedObjects",
+    0
+  ],
+  "GUID": "8f8d5d",
+  "Name": "Die_20",
+  "Nickname": "",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "1158e4458400b628f8dba7b16620335b198ec150095cb2525c4a0f945bbbcaab",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 2595,
+  "XmlUI_bytes": 0
+}

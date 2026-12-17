@@ -1,0 +1,18 @@
+{
+  "id": "00219_d0_02e062_Encoder",
+  "kind": "object",
+  "path": "ObjectStates/245",
+  "path_tokens": [
+    "ObjectStates",
+    245
+  ],
+  "GUID": "02e062",
+  "Name": "PiecePack_Arms",
+  "Nickname": "Encoder",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "01531fe10d9fb7f0e0c3e8697f7e783739aa6f3bf8e8a66ba07d67a755b11480",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 45687,
+  "XmlUI_bytes": 0
+}

@@ -1,0 +1,22 @@
+{
+  "id": "00170_d2_e1af73_Planar_Bridge_Enabler",
+  "kind": "object",
+  "path": "ObjectStates/221/ContainedObjects/0/ContainedObjects/10",
+  "path_tokens": [
+    "ObjectStates",
+    221,
+    "ContainedObjects",
+    0,
+    "ContainedObjects",
+    10
+  ],
+  "GUID": "e1af73",
+  "Name": "Custom_Token",
+  "Nickname": "Planar Bridge Enabler",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "066940f90fc03cc622e929622ffde9c201b0ad4882db0979b152dde28c07b0d6",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 3516,
+  "XmlUI_bytes": 0
+}

@@ -1,0 +1,24 @@
+{
+  "id": "00019_d3_a8422e_The_Beastmaster_Identity_Assassin_i_Unco",
+  "kind": "object",
+  "path": "ObjectStates/36/ContainedObjects/0/ContainedObjects/2/ContainedObjects/1",
+  "path_tokens": [
+    "ObjectStates",
+    36,
+    "ContainedObjects",
+    0,
+    "ContainedObjects",
+    2,
+    "ContainedObjects",
+    1
+  ],
+  "GUID": "a8422e",
+  "Name": "Card",
+  "Nickname": "The Beastmaster\nIdentity — Assassin\n[i]Uncommon[/i]",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "7a1589580f09d04388ec6cdd878f38afd0a3853a2b14ac0e13738f85ce2446b5",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 4316,
+  "XmlUI_bytes": 0
+}

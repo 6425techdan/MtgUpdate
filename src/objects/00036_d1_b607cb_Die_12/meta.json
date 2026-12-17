@@ -1,0 +1,20 @@
+{
+  "id": "00036_d1_b607cb_Die_12",
+  "kind": "object",
+  "path": "ObjectStates/51/ContainedObjects/0",
+  "path_tokens": [
+    "ObjectStates",
+    51,
+    "ContainedObjects",
+    0
+  ],
+  "GUID": "b607cb",
+  "Name": "Die_12",
+  "Nickname": "",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "34748541f4273a67ef9a2e20bc5c7ea25534c7a1fbdec33b97693e48135191d9",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 2599,
+  "XmlUI_bytes": 0
+}

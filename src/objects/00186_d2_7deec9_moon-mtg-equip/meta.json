@@ -1,0 +1,22 @@
+{
+  "id": "00186_d2_7deec9_moon-mtg-equip",
+  "kind": "object",
+  "path": "ObjectStates/221/ContainedObjects/0/ContainedObjects/26",
+  "path_tokens": [
+    "ObjectStates",
+    221,
+    "ContainedObjects",
+    0,
+    "ContainedObjects",
+    26
+  ],
+  "GUID": "7deec9",
+  "Name": "PiecePack_Moons",
+  "Nickname": "moon-mtg-equip",
+  "has_LuaScript": true,
+  "has_XmlUI": false,
+  "LuaScript_sha256": "072cb62bfadea15c2f4fe92572f2e21259111e5a6126a1330bd7e1fb599efd98",
+  "XmlUI_sha256": null,
+  "LuaScript_bytes": 5820,
+  "XmlUI_bytes": 0
+}
